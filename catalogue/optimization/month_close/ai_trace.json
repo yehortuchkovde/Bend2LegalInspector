@@ -1,0 +1,51 @@
+{
+  "workflow": "AI agent proposed candidates and authored case-specific laws. Bend searched the finite category and checked the proofs; no external AI invocation is claimed.",
+  "initial_plan": {
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "modes": {
+      "A": "EXPEDITED",
+      "B": "EXPEDITED",
+      "C": "EXPEDITED"
+    }
+  },
+  "initial_assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": true,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": true,
+    "cost_cents": 120000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 150000,
+    "finish_slots": {
+      "A": 1,
+      "B": 2,
+      "C": 3
+    }
+  },
+  "solver_plan": {
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "modes": {
+      "A": "STANDARD",
+      "B": "EXPEDITED",
+      "C": "STANDARD"
+    }
+  },
+  "category_count": 48,
+  "feasible_count": 10,
+  "rejected_suboptimal_claim": {
+    "source": "import Base\nimport ../../main.bend as A\nimport ../../catalogue/optimization/month_close/case.bend as C\nlaw initial_is_optimal_against_this_feasible_challenger:\n  {Nat.is_le(A.ops_cost(C.scenario(), C.initial()), A.ops_cost(C.scenario(), C.proposed())) == True{} : Bool}\ndef initial_is_optimal_against_this_feasible_challenger():\n  {==}\n",
+    "checker_output": "SOME PROOFS FAIL\nError:\n- expected : False{}\n- observed : True{}\nLocation: initial_is_optimal_against_this_feasible_challenger\n6 | def initial_is_optimal_against_this_feasible_challenger():\n7>|   {==}\n  |   ^^^^\n8 | \nNote: the left side of the equality is the expected, the right side is the observed.\n"
+  },
+  "improvement_cents": 40000
+}

@@ -1,0 +1,36 @@
+{
+  "workflow": "AI agent proposed candidates and authored case-specific laws. Bend searched the finite category and checked the proofs; no external AI invocation is claimed.",
+  "initial_plan": {
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "modes": {
+      "A": "EXPEDITED",
+      "B": "EXPEDITED",
+      "C": "EXPEDITED"
+    }
+  },
+  "initial_assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": false,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": false,
+    "cost_cents": 120000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 150000,
+    "finish_slots": {
+      "A": 1,
+      "B": 2,
+      "C": 3
+    }
+  },
+  "solver_plan": null,
+  "category_count": 48,
+  "feasible_count": 0,
+  "reason": "Budget $750 is below the proved $800 minimum timely cost; no constraints were relaxed."
+}

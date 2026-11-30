@@ -24,6 +24,12 @@ separate from procedural blocks. Label expected results independently and check
 the whole vector. Unknown means review. Proofs establish named predicates under
 assumptions; they do not establish true records, all-law compliance or payment authority.
 
+**Optimization:** The [use-case catalogue](catalogue/README.md) adds company
+budget/SLA constraints case by case, without adding statutory coverage. Two
+48-schedule examples increase contribution margin by $400 and $100; another is
+proved infeasible under its fixed budget. These are synthetic economics, not
+measured customer profit. See the [optimization model and proof scope](catalogue/optimization/README.md).
+
 - `main.bend` — implementation.
 - `LAWS.bend` — properties and their formal proofs.
 - `tests.bend` — complete expected result vectors for labelled examples.
@@ -35,6 +41,7 @@ make prove   # check the implementation and all declared proofs
 make test    # check Bend examples and the actual JSON fixtures
 python3 validate.py examples/minimal/proposal.json
 python3 validate.py examples/payments/proposal.json
+python3 optimize.py month_close
 ```
 
 `prove` uses Bend's built-in checker with `--check-only`. It checks types,

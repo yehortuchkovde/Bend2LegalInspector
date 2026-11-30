@@ -1,0 +1,1400 @@
+{
+  "provenance": "Independent Python enumeration of the written contract; no Bend/validator outputs were used as labels. Common checks are assumed true here and separately tested in Bend.",
+  "category_count": 48,
+  "feasible_count": 4,
+  "best_cost_cents": 90000,
+  "rows": [
+    {
+      "plan": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 60000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 210000,
+      "finish_slots": {
+        "A": 2,
+        "B": 4,
+        "C": 6
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 70000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 200000,
+      "finish_slots": {
+        "A": 2,
+        "B": 4,
+        "C": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 190000,
+      "finish_slots": {
+        "A": 2,
+        "B": 3,
+        "C": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": true,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "A": 2,
+        "B": 3,
+        "C": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "A": 1,
+        "B": 3,
+        "C": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": true,
+      "cost_cents": 100000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 170000,
+      "finish_slots": {
+        "A": 1,
+        "B": 3,
+        "C": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": true,
+      "cost_cents": 110000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 160000,
+      "finish_slots": {
+        "A": 1,
+        "B": 2,
+        "C": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 120000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 150000,
+      "finish_slots": {
+        "A": 1,
+        "B": 2,
+        "C": 3
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "C",
+          "B"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 60000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 210000,
+      "finish_slots": {
+        "A": 2,
+        "C": 4,
+        "B": 6
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "C",
+          "B"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 70000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 200000,
+      "finish_slots": {
+        "A": 2,
+        "C": 3,
+        "B": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "C",
+          "B"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 190000,
+      "finish_slots": {
+        "A": 2,
+        "C": 4,
+        "B": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "C",
+          "B"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "A": 2,
+        "C": 3,
+        "B": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "C",
+          "B"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "A": 1,
+        "C": 3,
+        "B": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "C",
+          "B"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 100000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 170000,
+      "finish_slots": {
+        "A": 1,
+        "C": 2,
+        "B": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "C",
+          "B"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 110000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 160000,
+      "finish_slots": {
+        "A": 1,
+        "C": 3,
+        "B": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "A",
+          "C",
+          "B"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 120000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 150000,
+      "finish_slots": {
+        "A": 1,
+        "C": 2,
+        "B": 3
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 60000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 210000,
+      "finish_slots": {
+        "B": 2,
+        "A": 4,
+        "C": 6
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 70000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 200000,
+      "finish_slots": {
+        "B": 2,
+        "A": 4,
+        "C": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 190000,
+      "finish_slots": {
+        "B": 1,
+        "A": 3,
+        "C": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "B": 1,
+        "A": 3,
+        "C": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "B": 2,
+        "A": 3,
+        "C": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 100000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 170000,
+      "finish_slots": {
+        "B": 2,
+        "A": 3,
+        "C": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": true,
+      "cost_cents": 110000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 160000,
+      "finish_slots": {
+        "B": 1,
+        "A": 2,
+        "C": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 120000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 150000,
+      "finish_slots": {
+        "B": 1,
+        "A": 2,
+        "C": 3
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "C",
+          "A"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 60000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 210000,
+      "finish_slots": {
+        "B": 2,
+        "C": 4,
+        "A": 6
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "C",
+          "A"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 70000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 200000,
+      "finish_slots": {
+        "B": 2,
+        "C": 3,
+        "A": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "C",
+          "A"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 190000,
+      "finish_slots": {
+        "B": 1,
+        "C": 3,
+        "A": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "C",
+          "A"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "B": 1,
+        "C": 2,
+        "A": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "C",
+          "A"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "B": 2,
+        "C": 4,
+        "A": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "C",
+          "A"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 100000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 170000,
+      "finish_slots": {
+        "B": 2,
+        "C": 3,
+        "A": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "C",
+          "A"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 110000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 160000,
+      "finish_slots": {
+        "B": 1,
+        "C": 3,
+        "A": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "B",
+          "C",
+          "A"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 120000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 150000,
+      "finish_slots": {
+        "B": 1,
+        "C": 2,
+        "A": 3
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 60000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 210000,
+      "finish_slots": {
+        "C": 2,
+        "A": 4,
+        "B": 6
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 70000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 200000,
+      "finish_slots": {
+        "C": 1,
+        "A": 3,
+        "B": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 190000,
+      "finish_slots": {
+        "C": 2,
+        "A": 4,
+        "B": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "C": 1,
+        "A": 3,
+        "B": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "C": 2,
+        "A": 3,
+        "B": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 100000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 170000,
+      "finish_slots": {
+        "C": 1,
+        "A": 2,
+        "B": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 110000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 160000,
+      "finish_slots": {
+        "C": 2,
+        "A": 3,
+        "B": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 120000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 150000,
+      "finish_slots": {
+        "C": 1,
+        "A": 2,
+        "B": 3
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "B",
+          "A"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 60000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 210000,
+      "finish_slots": {
+        "C": 2,
+        "B": 4,
+        "A": 6
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "B",
+          "A"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 70000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 200000,
+      "finish_slots": {
+        "C": 1,
+        "B": 3,
+        "A": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "B",
+          "A"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 190000,
+      "finish_slots": {
+        "C": 2,
+        "B": 3,
+        "A": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "B",
+          "A"
+        ],
+        "modes": {
+          "A": "STANDARD",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "C": 1,
+        "B": 2,
+        "A": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "B",
+          "A"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 90000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 180000,
+      "finish_slots": {
+        "C": 2,
+        "B": 4,
+        "A": 5
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "B",
+          "A"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "STANDARD",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 100000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 170000,
+      "finish_slots": {
+        "C": 1,
+        "B": 3,
+        "A": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "B",
+          "A"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "STANDARD"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 110000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 160000,
+      "finish_slots": {
+        "C": 2,
+        "B": 3,
+        "A": 4
+      }
+    },
+    {
+      "plan": {
+        "order": [
+          "C",
+          "B",
+          "A"
+        ],
+        "modes": {
+          "A": "EXPEDITED",
+          "B": "EXPEDITED",
+          "C": "EXPEDITED"
+        }
+      },
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 120000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 150000,
+      "finish_slots": {
+        "C": 1,
+        "B": 2,
+        "A": 3
+      }
+    }
+  ]
+}

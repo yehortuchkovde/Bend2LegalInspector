@@ -1,0 +1,33 @@
+{
+  "catalogue_version": "OPS_CATALOGUE_V1",
+  "category": "THREE_JOBS_ONE_TEAM_TWO_MODES_V1",
+  "entries": [
+    {
+      "id": "OPS_MONTH_CLOSE_V1",
+      "directory": "month_close",
+      "case_sha256": "e3e9352f2ed773cabebfcd3d16d7db089f2b24f834a0717c3414f7b5e01a5720",
+      "expected_results_sha256": "97116b008259e5b91221fefbadde75535723e76c637d15feb9410663983f6635",
+      "ad_hoc_laws_sha256": "aed506f2115a173c3b26bf28d233ba7e8cc9ebeace81c0863a4ee00787a6cbda",
+      "oracle_sha256": "d3830243a77e3a2de61dca719976e1aa8f3b08fa882507e36d595d7763b740ba"
+    },
+    {
+      "id": "OPS_EARLY_CLOSE_V1",
+      "directory": "early_close",
+      "case_sha256": "3d9530be3b3c38402578b4df8e0c401f2ca513ed6ccd9e2fdf8cfb5643a1fd3d",
+      "expected_results_sha256": "bf48b081f1b03f53b700d433655b23815b7c4302c1a0dd90cd0c3b87ce56235c",
+      "ad_hoc_laws_sha256": "c2c3ba478c4c0ee6b526bf23649b148f6b19857e543c7a3a4403b0a2a20bf8b2",
+      "oracle_sha256": "9aabb793de4fcef7c87ed0925de4443a75e9c6e39b91ef539961ab8ba2ded5b7"
+    },
+    {
+      "id": "OPS_TIGHT_BUDGET_V1",
+      "directory": "tight_budget",
+      "case_sha256": "501dca409895cfb78f69ce77267f17c1bc060c87322962140c3524befa9ecc7d",
+      "expected_results_sha256": "1b3b5264fc550c911a8f48d400b4afff8bb78dc9605bf00a222863cd2c16cf2f",
+      "ad_hoc_laws_sha256": "4a6362bccf334abe71170bb912dbbb6c56ac35f4808b7c7d1747389f141b0e60",
+      "oracle_sha256": "71fff918455ed9dd21e93a512e1ba50ed349ff89eb9a48c6d74722797745831c"
+    }
+  ],
+  "common_rules_source": "../../examples/minimal/CUSTOM_RULES.md",
+  "source_manifest": "../../examples/minimal/sources/manifest.json",
+  "assumptions": "All company fees/costs/durations and service deadlines are synthetic case data. No measured customer profitability or new statutory coverage is claimed."
+}

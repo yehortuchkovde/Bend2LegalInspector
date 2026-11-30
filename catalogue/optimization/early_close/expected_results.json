@@ -1,0 +1,15 @@
+{
+  "label_origin": "Manually computed before implementation from fixed costs and the declared 48-plan category, not validator output. Feasible counts are verified separately.",
+  "common_vector_per_job": {
+    "R1": "PASS",
+    "R2": "PASS",
+    "R3": "PASS"
+  },
+  "revenue_cents": 270000,
+  "initial_cost_cents": 100000,
+  "optimal_cost_cents": 90000,
+  "initial_margin_cents": 170000,
+  "optimal_margin_cents": 180000,
+  "saving_cents": 10000,
+  "feasible_count": 4
+}

@@ -1,0 +1,12 @@
+{
+  "order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "modes": {
+    "A": "STANDARD",
+    "B": "EXPEDITED",
+    "C": "EXPEDITED"
+  }
+}

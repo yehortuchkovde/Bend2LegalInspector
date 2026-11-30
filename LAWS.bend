@@ -1,5 +1,8 @@
 import Base
 import ./main.bend as A
+import ./catalogue/optimization/month_close/LAWS.bend as Ops_month_close
+import ./catalogue/optimization/early_close/LAWS.bend as Ops_early_close
+import ./catalogue/optimization/tight_budget/LAWS.bend as Ops_tight_budget
 
 # R1: 29 USC 1056(d)(3)(D)(iii); R2: Marsh I.7 p.3; R3: Marsh II.3 p.9.
 # Definitions and source URLs are in main.bend and examples/minimal/CUSTOM_RULES.md.
@@ -971,3 +974,180 @@ def acme_new_entitlement_by_life_flags(amount, member, prior, new_payee):
     case False{} False{} False{}:
       {==}
 
+
+# OPS category S1: all typed schedules appear exactly once; no candidate is omitted.
+law ops_category_cardinality:
+  {List.length(&2, A.OpsPlan, A.ops_all_plans()) == 48n : Nat}
+def ops_category_cardinality():
+  {==}
+
+law ops_category_complete_unique:
+  for candidate: A.OpsPlan
+  {A.ops_plan_count(A.ops_all_plans(), candidate) == 1n : Nat}
+def ops_category_complete_unique(candidate):
+  match candidate:
+    case A.OpsPlan{A.OpsOrderABC{}, False{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderABC{}, False{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderABC{}, False{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderABC{}, False{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderABC{}, True{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderABC{}, True{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderABC{}, True{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderABC{}, True{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderACB{}, False{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderACB{}, False{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderACB{}, False{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderACB{}, False{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderACB{}, True{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderACB{}, True{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderACB{}, True{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderACB{}, True{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBAC{}, False{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBAC{}, False{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBAC{}, False{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBAC{}, False{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBAC{}, True{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBAC{}, True{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBAC{}, True{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBAC{}, True{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBCA{}, False{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBCA{}, False{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBCA{}, False{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBCA{}, False{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBCA{}, True{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBCA{}, True{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBCA{}, True{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderBCA{}, True{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCAB{}, False{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCAB{}, False{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCAB{}, False{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCAB{}, False{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCAB{}, True{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCAB{}, True{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCAB{}, True{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCAB{}, True{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCBA{}, False{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCBA{}, False{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCBA{}, False{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCBA{}, False{}, True{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCBA{}, True{}, False{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCBA{}, True{}, False{}, True{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCBA{}, True{}, True{}, False{}}:
+      {==}
+    case A.OpsPlan{A.OpsOrderCBA{}, True{}, True{}, True{}}:
+      {==}
+
+law ops_unknown_or_failed_common_blocks_solver:
+  for +scenario: A.OpsCase
+  for e: {A.ops_common_ready(scenario) == False{} : Bool}
+  {A.ops_optimize(scenario) == None{} : Maybe<&2, A.OpsPlan>}
+def ops_unknown_or_failed_common_blocks_solver(scenario, e):
+  %e : {A.ops_optimize(scenario) == A.ops_search_ready(_, scenario) : Maybe<&2, A.OpsPlan>}
+  {==}
+
+law ops_profit_requires_funding:
+  for +scenario: A.OpsCase
+  for +candidate: A.OpsPlan
+  for e: {A.ops_funded(scenario, candidate) == False{} : Bool}
+  {A.ops_profit(scenario, candidate) == None{} : Maybe<&2, Nat>}
+def ops_profit_requires_funding(scenario, candidate, e):
+  %e : {A.ops_profit(scenario, candidate) == A.ops_profit_guard(_, A.ops_revenue(scenario), A.ops_cost(scenario, candidate)) : Maybe<&2, Nat>}
+  {==}
+
+
+# Equivalent scalar assertion avoids a large nested-Nat conversion in Bend 2.0.40.
+# These reflection laws preserve the original "Some exact amount" meaning.
+law ops_nat_equality_sound:
+  for +a: Nat
+  for +b: Nat
+  for e: {Nat.is_eq(a, b) == True{} : Bool}
+  {a == b : Nat}
+def ops_nat_equality_sound(a, b, e):
+  match a b:
+    case 0n 0n:
+      {==}
+    case 0n 1n+bp:
+      absurd({0n == 1n+bp : Nat}, contradiction(e))
+    case 1n+ap 0n:
+      absurd({1n+ap == 0n : Nat}, contradiction(e))
+    case 1n+ap 1n+bp:
+      %ops_nat_equality_sound(ap, bp, e) : {1n+ap == 1n+_ : Nat}
+      {==}
+
+law ops_nat_equality_refl:
+  for a: Nat
+  {Nat.is_eq(a, a) == True{} : Bool}
+def ops_nat_equality_refl(a):
+  match a:
+    case 0n:
+      {==}
+    case 1n+p:
+      ops_nat_equality_refl(p)
+
+law ops_profit_equals_sound:
+  for +value: Maybe<&2, Nat>
+  for +expected: Nat
+  for e: {A.ops_profit_equals(value, expected) == True{} : Bool}
+  {value == Some{expected} : Maybe<&2, Nat>}
+def ops_profit_equals_sound(value, expected, e):
+  match value:
+    case None{}:
+      absurd({None{} == Some{expected} : Maybe<&2, Nat>}, contradiction(e))
+    case Some{actual}:
+      %ops_nat_equality_sound(actual, expected, e) : {Some{actual} == Some{_} : Maybe<&2, Nat>}
+      {==}
+
+law ops_profit_equals_complete:
+  for +value: Maybe<&2, Nat>
+  for +expected: Nat
+  for e: {value == Some{expected} : Maybe<&2, Nat>}
+  {A.ops_profit_equals(value, expected) == True{} : Bool}
+def ops_profit_equals_complete(value, expected, e):
+  %Equal.sym(Maybe<&2, Nat>, value, Some{expected}, e) : {A.ops_profit_equals(_, expected) == True{} : Bool}
+  ops_nat_equality_refl(expected)

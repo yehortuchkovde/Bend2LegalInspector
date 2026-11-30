@@ -1,0 +1,164 @@
+{
+  "case_id": "OPS_EARLY_CLOSE_V1",
+  "category": "THREE_JOBS_ONE_TEAM_TWO_MODES_V1",
+  "verdict": "PASS_SELECTED",
+  "business_outcome": "FEASIBLE_SCHEDULE",
+  "common_checks": {
+    "A": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    },
+    "B": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    },
+    "C": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    }
+  },
+  "ad_hoc_laws": {
+    "budget_cents": 110000,
+    "deadline_slots": {
+      "A": 2,
+      "B": 3,
+      "C": 4
+    },
+    "required_jobs": [
+      "A",
+      "B",
+      "C"
+    ],
+    "single_team": true,
+    "nonpreemptive": true,
+    "no_idle": true,
+    "standard_duration_slots": 2,
+    "expedited_duration_slots": 1,
+    "minimum_margin_cents": 0
+  },
+  "candidate": {
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "modes": {
+      "A": "STANDARD",
+      "B": "EXPEDITED",
+      "C": "EXPEDITED"
+    }
+  },
+  "assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": true,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": true,
+    "cost_cents": 90000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 180000,
+    "finish_slots": {
+      "A": 2,
+      "B": 3,
+      "C": 4
+    }
+  },
+  "optimal_within_category": true,
+  "optimality_gap_cents": 0,
+  "contribution_margin_cents": 180000,
+  "initial_assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": true,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": true,
+    "cost_cents": 100000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 170000,
+    "finish_slots": {
+      "A": 1,
+      "B": 3,
+      "C": 4
+    }
+  },
+  "best_plan": {
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "modes": {
+      "A": "STANDARD",
+      "B": "EXPEDITED",
+      "C": "EXPEDITED"
+    }
+  },
+  "best_assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": true,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": true,
+    "cost_cents": 90000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 180000,
+    "finish_slots": {
+      "A": 2,
+      "B": 3,
+      "C": 4
+    }
+  },
+  "saving_vs_initial_cents": 10000,
+  "certificate": "Checked separately by make prove; this invocation evaluates candidates.",
+  "calendar": {
+    "timezone": "UTC",
+    "window_start": "2026-12-02T09:00:00Z",
+    "slot_minutes": 60,
+    "slot_ends": [
+      "2026-12-02T10:00:00Z",
+      "2026-12-02T11:00:00Z",
+      "2026-12-02T12:00:00Z",
+      "2026-12-02T13:00:00Z",
+      "2026-12-02T14:00:00Z",
+      "2026-12-02T15:00:00Z"
+    ]
+  },
+  "versions": {
+    "case": "OPS_EARLY_CLOSE_V1",
+    "rules": "OPS_EARLY_CLOSE_RULES_V1",
+    "case_sha256": "3d9530be3b3c38402578b4df8e0c401f2ca513ed6ccd9e2fdf8cfb5643a1fd3d",
+    "ad_hoc_laws_sha256": "c2c3ba478c4c0ee6b526bf23649b148f6b19857e543c7a3a4403b0a2a20bf8b2",
+    "certificate_sha256": "d9f519211f617a0d545a407c807f73b2994ea79de3c59e0fd6ed3a1ebc1ac491",
+    "binding_sha256": "82450acd9affefc69c85ff8e8956b33263ceed7bf4f88de0a5f03cdc484025c1",
+    "model_sha256": "1fa5fe8069c73c4254d47d5d0cbe5fd39dc2c267693ae190f43111df9b288005",
+    "adapter_sha256": "7196dd450310caf1719106a04a4188433437b66b6f85b63207f84c2ffcbbff41"
+  },
+  "limits": [
+    "Maximum contribution margin only in the 48-schedule category and fixed case policy.",
+    "Fees/costs/durations, equal quality, supplied legal facts and other eligibility are synthetic/trusted assumptions.",
+    "No overhead/tax/risk model, real profitability claim, new legal coverage, payment authorisation or filing."
+  ],
+  "finish_utc": {
+    "A": "2026-12-02T11:00:00Z",
+    "B": "2026-12-02T12:00:00Z",
+    "C": "2026-12-02T13:00:00Z"
+  }
+}

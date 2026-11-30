@@ -35,8 +35,10 @@ The calendar itself and its mapping from dates remain supplied assumptions.
 ## Verification
 
 Local Bend 2.0.40, built-in `--check-only`: `make prove` and `make test` pass.
-There are 53 universal laws in the whole project and 24 full-report assertions
-across the two manually labelled example sets. The benchmark separately executes
+This slice retains 53 legal/model laws and 24 full-report assertions across the
+two manually labelled example sets. The later [optimization catalogue](../../catalogue/optimization/COVERAGE.md)
+adds 38 laws and six report assertions without expanding statutory coverage.
+The benchmark separately executes
 263 frozen synthetic JSON cases, preserving complete expected result vectors.
 Mutations that ignore prior/new payees, swap the period tables, or ignore invalid
 state coverage were each rejected by the universal proof gate.

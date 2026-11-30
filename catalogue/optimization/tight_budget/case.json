@@ -1,0 +1,105 @@
+{
+  "case_id": "OPS_TIGHT_BUDGET_V1",
+  "category": "THREE_JOBS_ONE_TEAM_TWO_MODES_V1",
+  "rule_set_version": "OPS_TIGHT_BUDGET_RULES_V1",
+  "synthetic": true,
+  "company": "Fictional Acme QDRO processing service",
+  "jobs": [
+    {
+      "job_id": "A",
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 100000,
+          "prior_award_cents": 30000,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 50000
+        }
+      },
+      "fee_cents": 100000,
+      "standard_cost_cents": 20000,
+      "expedited_cost_cents": 50000
+    },
+    {
+      "job_id": "B",
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 120000,
+          "prior_award_cents": 20000,
+          "appeal_window_expired": false,
+          "participant_written_waiver_received": true,
+          "recipient_written_waiver_received": true,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 60000
+        }
+      },
+      "fee_cents": 90000,
+      "standard_cost_cents": 25000,
+      "expedited_cost_cents": 45000
+    },
+    {
+      "job_id": "C",
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 80000,
+          "prior_award_cents": 0,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 40000
+        }
+      },
+      "fee_cents": 80000,
+      "standard_cost_cents": 15000,
+      "expedited_cost_cents": 25000
+    }
+  ],
+  "ad_hoc_laws": {
+    "budget_cents": 75000,
+    "deadline_slots": {
+      "A": 2,
+      "B": 3,
+      "C": 5
+    },
+    "required_jobs": [
+      "A",
+      "B",
+      "C"
+    ],
+    "single_team": true,
+    "nonpreemptive": true,
+    "no_idle": true,
+    "standard_duration_slots": 2,
+    "expedited_duration_slots": 1,
+    "minimum_margin_cents": 0
+  },
+  "calendar": {
+    "timezone": "UTC",
+    "window_start": "2026-12-03T09:00:00Z",
+    "slot_minutes": 60,
+    "slot_ends": [
+      "2026-12-03T10:00:00Z",
+      "2026-12-03T11:00:00Z",
+      "2026-12-03T12:00:00Z",
+      "2026-12-03T13:00:00Z",
+      "2026-12-03T14:00:00Z",
+      "2026-12-03T15:00:00Z"
+    ]
+  },
+  "objective": "Maximize fixed service fees less variable processing cost, with all jobs completed and every common/ad_hoc constraint satisfied."
+}

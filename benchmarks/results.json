@@ -596,8 +596,8 @@
   "failure_category_errors": 0,
   "failure_witness_coverage": 1.0,
   "version_hashes": {
-    "main.bend": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
-    "LAWS.bend": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+    "main.bend": "1fa5fe8069c73c4254d47d5d0cbe5fd39dc2c267693ae190f43111df9b288005",
+    "LAWS.bend": "92c6e6cb6ace415b7d6f5cbac1bcf84b502c97825e2ec7e44e18ac331fd605d3",
     "validate.py": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
     "benchmark.py": "f3ab64de315e5826c3bff0f9412e8e74ce3e68fbc2309c8a2a1d29e1e54e25d6"
   },

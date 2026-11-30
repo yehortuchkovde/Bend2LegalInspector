@@ -1,0 +1,164 @@
+{
+  "case_id": "OPS_MONTH_CLOSE_V1",
+  "category": "THREE_JOBS_ONE_TEAM_TWO_MODES_V1",
+  "verdict": "PASS_SELECTED",
+  "business_outcome": "FEASIBLE_SCHEDULE",
+  "common_checks": {
+    "A": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    },
+    "B": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    },
+    "C": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    }
+  },
+  "ad_hoc_laws": {
+    "budget_cents": 130000,
+    "deadline_slots": {
+      "A": 2,
+      "B": 3,
+      "C": 5
+    },
+    "required_jobs": [
+      "A",
+      "B",
+      "C"
+    ],
+    "single_team": true,
+    "nonpreemptive": true,
+    "no_idle": true,
+    "standard_duration_slots": 2,
+    "expedited_duration_slots": 1,
+    "minimum_margin_cents": 0
+  },
+  "candidate": {
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "modes": {
+      "A": "STANDARD",
+      "B": "EXPEDITED",
+      "C": "STANDARD"
+    }
+  },
+  "assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": true,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": true,
+    "cost_cents": 80000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 190000,
+    "finish_slots": {
+      "A": 2,
+      "B": 3,
+      "C": 5
+    }
+  },
+  "optimal_within_category": true,
+  "optimality_gap_cents": 0,
+  "contribution_margin_cents": 190000,
+  "initial_assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": true,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": true,
+    "cost_cents": 120000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 150000,
+    "finish_slots": {
+      "A": 1,
+      "B": 2,
+      "C": 3
+    }
+  },
+  "best_plan": {
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "modes": {
+      "A": "STANDARD",
+      "B": "EXPEDITED",
+      "C": "STANDARD"
+    }
+  },
+  "best_assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": true,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": true,
+    "cost_cents": 80000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 190000,
+    "finish_slots": {
+      "A": 2,
+      "B": 3,
+      "C": 5
+    }
+  },
+  "saving_vs_initial_cents": 40000,
+  "certificate": "Checked separately by make prove; this invocation evaluates candidates.",
+  "calendar": {
+    "timezone": "UTC",
+    "window_start": "2026-12-01T09:00:00Z",
+    "slot_minutes": 60,
+    "slot_ends": [
+      "2026-12-01T10:00:00Z",
+      "2026-12-01T11:00:00Z",
+      "2026-12-01T12:00:00Z",
+      "2026-12-01T13:00:00Z",
+      "2026-12-01T14:00:00Z",
+      "2026-12-01T15:00:00Z"
+    ]
+  },
+  "versions": {
+    "case": "OPS_MONTH_CLOSE_V1",
+    "rules": "OPS_MONTH_CLOSE_RULES_V1",
+    "case_sha256": "e3e9352f2ed773cabebfcd3d16d7db089f2b24f834a0717c3414f7b5e01a5720",
+    "ad_hoc_laws_sha256": "aed506f2115a173c3b26bf28d233ba7e8cc9ebeace81c0863a4ee00787a6cbda",
+    "certificate_sha256": "70f508483ecfe884bfa7f032abfe20128ec37932e3c7e6e140e0c95ab297f5a9",
+    "binding_sha256": "82b339e15660b98a2c79f2e1106ce2b31016696be69bbcf0bfdbf2cd5ac0ed78",
+    "model_sha256": "1fa5fe8069c73c4254d47d5d0cbe5fd39dc2c267693ae190f43111df9b288005",
+    "adapter_sha256": "7196dd450310caf1719106a04a4188433437b66b6f85b63207f84c2ffcbbff41"
+  },
+  "limits": [
+    "Maximum contribution margin only in the 48-schedule category and fixed case policy.",
+    "Fees/costs/durations, equal quality, supplied legal facts and other eligibility are synthetic/trusted assumptions.",
+    "No overhead/tax/risk model, real profitability claim, new legal coverage, payment authorisation or filing."
+  ],
+  "finish_utc": {
+    "A": "2026-12-01T11:00:00Z",
+    "B": "2026-12-01T12:00:00Z",
+    "C": "2026-12-01T14:00:00Z"
+  }
+}

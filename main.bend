@@ -439,3 +439,298 @@ def validate_payments(profile_supported: Bool, input: Maybe<&2, PaymentInput>) -
 # Source predicates and input completeness, independent of check_payment_row.
 def spec_acme_payments(+pension: Nat, +prior: Nat, +new_award: Nat, +before: List<&2, StatePayment>, +after: List<&2, StatePayment>) -> Bool:
   Bool.and(spec_usc29_1056_d_3_D_iii(pension, prior, new_award), Bool.and(Bool.and(spec_usc29_1056_d_3_A_rows(PriorPayment{}, pension, prior, 0n, before), spec_usc29_1056_d_3_A_rows(PriorPayment{}, pension, prior, new_award, after)), Bool.and(Bool.and(spec_usc29_1056_d_3_A_rows(NewPayment{}, pension, prior, 0n, before), spec_usc29_1056_d_3_A_rows(NewPayment{}, pension, prior, new_award, after)), Bool.and(Bool.and(spec_usc29_1056_d_3_A_rows(TotalPayment{}, pension, prior, 0n, before), spec_usc29_1056_d_3_A_rows(TotalPayment{}, pension, prior, new_award, after)), Bool.and(valid_state_table(before), valid_state_table(after))))))
+
+# Company optimization category: no new statutory rules.
+# All business constraints are scenario-specific; see catalogue/optimization/.
+type OpsOrder is Data:
+  OpsOrderABC{}
+  OpsOrderACB{}
+  OpsOrderBAC{}
+  OpsOrderBCA{}
+  OpsOrderCAB{}
+  OpsOrderCBA{}
+
+type OpsPlan is Data:
+  OpsPlan{order: OpsOrder, expedited_a: Bool, expedited_b: Bool, expedited_c: Bool}
+
+type OpsJob is Data:
+  OpsJob{facts: ModelFacts, candidate: Candidate, fee: Nat, standard_cost: Nat, expedited_cost: Nat}
+
+type OpsCase is Data:
+  OpsCase{a: OpsJob, b: OpsJob, c: OpsJob, budget: Nat, deadline_a: Nat, deadline_b: Nat, deadline_c: Nat}
+
+type OpsFinish is Data:
+  OpsFinish{a: Nat, b: Nat, c: Nat}
+
+def ops_duration(expedited: Bool) -> Nat:
+  match expedited:
+    case True{}:
+      1n
+    case False{}:
+      2n
+
+def ops_job_common_ready(job: OpsJob) -> Bool:
+  OpsJob{facts, candidate, fee, standard, expedited} = job
+  accepted(validate(True{}, facts, candidate))
+
+def ops_common_ready(scenario: OpsCase) -> Bool:
+  OpsCase{a, b, c, budget, da, db, dc} = scenario
+  Bool.and(ops_job_common_ready(a), Bool.and(ops_job_common_ready(b), ops_job_common_ready(c)))
+
+def ops_job_cost(job: OpsJob, expedited: Bool) -> Nat:
+  OpsJob{facts, candidate, fee, standard, fast} = job
+  Bool.pick(Nat, expedited, fast, standard)
+
+def ops_job_fee(job: OpsJob) -> Nat:
+  OpsJob{facts, candidate, fee, standard, fast} = job
+  fee
+
+def ops_revenue(scenario: OpsCase) -> Nat:
+  OpsCase{a, b, c, budget, da, db, dc} = scenario
+  Nat.add(ops_job_fee(a), Nat.add(ops_job_fee(b), ops_job_fee(c)))
+
+def ops_cost(scenario: OpsCase, plan: OpsPlan) -> Nat:
+  OpsCase{a, b, c, budget, da, db, dc} = scenario
+  OpsPlan{order, ea, eb, ec} = plan
+  Nat.add(ops_job_cost(a, ea), Nat.add(ops_job_cost(b, eb), ops_job_cost(c, ec)))
+
+# A typed order executes every required job exactly once, sequentially without idle.
+def ops_finish_order(order: OpsOrder, +a: Nat, +b: Nat, +c: Nat) -> OpsFinish:
+  match order:
+    case OpsOrderABC{}:
+      OpsFinish{a, Nat.add(a, b), Nat.add(a, Nat.add(b, c))}
+    case OpsOrderACB{}:
+      OpsFinish{a, Nat.add(a, Nat.add(c, b)), Nat.add(a, c)}
+    case OpsOrderBAC{}:
+      OpsFinish{Nat.add(b, a), b, Nat.add(b, Nat.add(a, c))}
+    case OpsOrderBCA{}:
+      OpsFinish{Nat.add(b, Nat.add(c, a)), b, Nat.add(b, c)}
+    case OpsOrderCAB{}:
+      OpsFinish{Nat.add(c, a), Nat.add(c, Nat.add(a, b)), c}
+    case OpsOrderCBA{}:
+      OpsFinish{Nat.add(c, Nat.add(b, a)), Nat.add(c, b), c}
+
+def ops_finish(plan: OpsPlan) -> OpsFinish:
+  OpsPlan{order, ea, eb, ec} = plan
+  ops_finish_order(order, ops_duration(ea), ops_duration(eb), ops_duration(ec))
+
+def ops_deadlines_checked(da: Nat, db: Nat, dc: Nat, finish: OpsFinish) -> Bool:
+  OpsFinish{a, b, c} = finish
+  Bool.and(Nat.is_le(a, da), Bool.and(Nat.is_le(b, db), Nat.is_le(c, dc)))
+
+def ops_deadlines_ok(scenario: OpsCase, plan: OpsPlan) -> Bool:
+  OpsCase{a, b, c, budget, da, db, dc} = scenario
+  ops_deadlines_checked(da, db, dc, ops_finish(plan))
+
+def ops_budget_ok(+scenario: OpsCase, plan: OpsPlan) -> Bool:
+  OpsCase{a, b, c, budget, da, db, dc} = scenario
+  Nat.is_le(ops_cost(OpsCase{a, b, c, budget, da, db, dc}, plan), budget)
+
+def ops_funded(+scenario: OpsCase, plan: OpsPlan) -> Bool:
+  Nat.is_le(ops_cost(scenario, plan), ops_revenue(scenario))
+
+def ops_business_feasible(+scenario: OpsCase, +plan: OpsPlan) -> Bool:
+  Bool.and(ops_budget_ok(scenario, plan), Bool.and(ops_deadlines_ok(scenario, plan), ops_funded(scenario, plan)))
+
+def ops_admitted(+scenario: OpsCase, plan: OpsPlan) -> Bool:
+  Bool.and(ops_common_ready(scenario), ops_business_feasible(scenario, plan))
+
+# Establish funds before Nat.sub; unaffordable cost returns None, never a zero profit.
+def ops_profit_guard(funded: Bool, fee: Nat, cost: Nat) -> Maybe<&2, Nat>:
+  match funded:
+    case True{}:
+      Some{Nat.sub(fee, cost)}
+    case False{}:
+      None{}
+
+def ops_profit(+scenario: OpsCase, +plan: OpsPlan) -> Maybe<&2, Nat>:
+  ops_profit_guard(ops_funded(scenario, plan), ops_revenue(scenario), ops_cost(scenario, plan))
+
+def ops_profit_le(a: Maybe<&2, Nat>, b: Maybe<&2, Nat>) -> Bool:
+  match a b:
+    case Some{x} Some{y}:
+      Nat.is_le(x, y)
+    case _ _:
+      False{}
+
+def ops_all_plans() -> List<&2, OpsPlan>:
+  [
+    OpsPlan{OpsOrderABC{}, False{}, False{}, False{}},
+    OpsPlan{OpsOrderABC{}, False{}, False{}, True{}},
+    OpsPlan{OpsOrderABC{}, False{}, True{}, False{}},
+    OpsPlan{OpsOrderABC{}, False{}, True{}, True{}},
+    OpsPlan{OpsOrderABC{}, True{}, False{}, False{}},
+    OpsPlan{OpsOrderABC{}, True{}, False{}, True{}},
+    OpsPlan{OpsOrderABC{}, True{}, True{}, False{}},
+    OpsPlan{OpsOrderABC{}, True{}, True{}, True{}},
+    OpsPlan{OpsOrderACB{}, False{}, False{}, False{}},
+    OpsPlan{OpsOrderACB{}, False{}, False{}, True{}},
+    OpsPlan{OpsOrderACB{}, False{}, True{}, False{}},
+    OpsPlan{OpsOrderACB{}, False{}, True{}, True{}},
+    OpsPlan{OpsOrderACB{}, True{}, False{}, False{}},
+    OpsPlan{OpsOrderACB{}, True{}, False{}, True{}},
+    OpsPlan{OpsOrderACB{}, True{}, True{}, False{}},
+    OpsPlan{OpsOrderACB{}, True{}, True{}, True{}},
+    OpsPlan{OpsOrderBAC{}, False{}, False{}, False{}},
+    OpsPlan{OpsOrderBAC{}, False{}, False{}, True{}},
+    OpsPlan{OpsOrderBAC{}, False{}, True{}, False{}},
+    OpsPlan{OpsOrderBAC{}, False{}, True{}, True{}},
+    OpsPlan{OpsOrderBAC{}, True{}, False{}, False{}},
+    OpsPlan{OpsOrderBAC{}, True{}, False{}, True{}},
+    OpsPlan{OpsOrderBAC{}, True{}, True{}, False{}},
+    OpsPlan{OpsOrderBAC{}, True{}, True{}, True{}},
+    OpsPlan{OpsOrderBCA{}, False{}, False{}, False{}},
+    OpsPlan{OpsOrderBCA{}, False{}, False{}, True{}},
+    OpsPlan{OpsOrderBCA{}, False{}, True{}, False{}},
+    OpsPlan{OpsOrderBCA{}, False{}, True{}, True{}},
+    OpsPlan{OpsOrderBCA{}, True{}, False{}, False{}},
+    OpsPlan{OpsOrderBCA{}, True{}, False{}, True{}},
+    OpsPlan{OpsOrderBCA{}, True{}, True{}, False{}},
+    OpsPlan{OpsOrderBCA{}, True{}, True{}, True{}},
+    OpsPlan{OpsOrderCAB{}, False{}, False{}, False{}},
+    OpsPlan{OpsOrderCAB{}, False{}, False{}, True{}},
+    OpsPlan{OpsOrderCAB{}, False{}, True{}, False{}},
+    OpsPlan{OpsOrderCAB{}, False{}, True{}, True{}},
+    OpsPlan{OpsOrderCAB{}, True{}, False{}, False{}},
+    OpsPlan{OpsOrderCAB{}, True{}, False{}, True{}},
+    OpsPlan{OpsOrderCAB{}, True{}, True{}, False{}},
+    OpsPlan{OpsOrderCAB{}, True{}, True{}, True{}},
+    OpsPlan{OpsOrderCBA{}, False{}, False{}, False{}},
+    OpsPlan{OpsOrderCBA{}, False{}, False{}, True{}},
+    OpsPlan{OpsOrderCBA{}, False{}, True{}, False{}},
+    OpsPlan{OpsOrderCBA{}, False{}, True{}, True{}},
+    OpsPlan{OpsOrderCBA{}, True{}, False{}, False{}},
+    OpsPlan{OpsOrderCBA{}, True{}, False{}, True{}},
+    OpsPlan{OpsOrderCBA{}, True{}, True{}, False{}},
+    OpsPlan{OpsOrderCBA{}, True{}, True{}, True{}},
+  ]
+
+def ops_order_equal(a: OpsOrder, b: OpsOrder) -> Bool:
+  match a b:
+    case OpsOrderABC{} OpsOrderABC{}:
+      True{}
+    case OpsOrderACB{} OpsOrderACB{}:
+      True{}
+    case OpsOrderBAC{} OpsOrderBAC{}:
+      True{}
+    case OpsOrderBCA{} OpsOrderBCA{}:
+      True{}
+    case OpsOrderCAB{} OpsOrderCAB{}:
+      True{}
+    case OpsOrderCBA{} OpsOrderCBA{}:
+      True{}
+    case _ _:
+      False{}
+
+def ops_plan_equal(a: OpsPlan, b: OpsPlan) -> Bool:
+  OpsPlan{ao, aa, ab, ac} = a
+  OpsPlan{bo, ba, bb, bc} = b
+  Bool.and(ops_order_equal(ao, bo), Bool.and(Bool.not(Bool.xor(aa, ba)), Bool.and(Bool.not(Bool.xor(ab, bb)), Bool.not(Bool.xor(ac, bc)))))
+
+def ops_plan_count(plans: List<&2, OpsPlan>, +plan: OpsPlan) -> Nat:
+  match plans:
+    case Nil{}:
+      0n
+    case head <> rest:
+      count_bump(ops_plan_equal(head, plan), ops_plan_count(rest, plan))
+
+def ops_cheaper(take: Bool, challenger: OpsPlan, incumbent: OpsPlan) -> Maybe<&2, OpsPlan>:
+  match take:
+    case True{}:
+      Some{challenger}
+    case False{}:
+      Some{incumbent}
+
+def ops_choose(allowed: Bool, +scenario: OpsCase, +challenger: OpsPlan, incumbent: Maybe<&2, OpsPlan>) -> Maybe<&2, OpsPlan>:
+  match allowed incumbent:
+    case False{} incumbent:
+      incumbent
+    case True{} None{}:
+      Some{challenger}
+    case True{} Some{+current}:
+      ops_cheaper(Nat.is_le(ops_cost(scenario, challenger), ops_cost(scenario, current)), challenger, current)
+
+def ops_search(plans: List<&2, OpsPlan>, +scenario: OpsCase) -> Maybe<&2, OpsPlan>:
+  match plans:
+    case Nil{}:
+      None{}
+    case +head <> rest:
+      ops_choose(ops_business_feasible(scenario, head), scenario, head, ops_search(rest, scenario))
+
+def ops_search_ready(ready: Bool, scenario: OpsCase) -> Maybe<&2, OpsPlan>:
+  match ready:
+    case True{}:
+      ops_search(ops_all_plans(), scenario)
+    case False{}:
+      None{}
+
+def ops_optimize(+scenario: OpsCase) -> Maybe<&2, OpsPlan>:
+  ops_search_ready(ops_common_ready(scenario), scenario)
+
+# Catalogue reporting: separate common rules, business constraints and economics.
+type OpsAssessment is Data:
+  OpsAssessment{common: Bool, budget: Bool, timeline: Bool, funded: Bool, admitted: Bool, cost: Nat, fees: Nat, margin: Maybe<&2, Nat>, finish: OpsFinish}
+
+def ops_budget_limit(scenario: OpsCase) -> Nat:
+  OpsCase{a, b, c, budget, da, db, dc} = scenario
+  budget
+
+def ops_assess_ready(+ready: Bool, +scenario: OpsCase, +plan: OpsPlan) -> OpsAssessment:
+  +cost = ops_cost(scenario, plan)
+  +fees = ops_revenue(scenario)
+  +budget = Nat.is_le(cost, ops_budget_limit(scenario))
+  +timeline = ops_deadlines_ok(scenario, plan)
+  +funded = Nat.is_le(cost, fees)
+  OpsAssessment{ready, budget, timeline, funded, Bool.and(ready, Bool.and(budget, Bool.and(timeline, funded))), cost, fees, ops_profit_guard(funded, fees, cost), ops_finish(plan)}
+
+def ops_assess(+scenario: OpsCase, plan: OpsPlan) -> OpsAssessment:
+  ops_assess_ready(ops_common_ready(scenario), scenario, plan)
+
+def ops_assess_ready_many(+ready: Bool, +scenario: OpsCase, plans: List<&2, OpsPlan>) -> List<&2, OpsAssessment>:
+  match plans:
+    case Nil{}:
+      Nil{}
+    case plan <> rest:
+      ops_assess_ready(ready, scenario, plan) <> ops_assess_ready_many(ready, scenario, rest)
+
+def ops_assess_all(+scenario: OpsCase) -> List<&2, OpsAssessment>:
+  ops_assess_ready_many(ops_common_ready(scenario), scenario, ops_all_plans())
+
+# Lossless scalar wire format avoids the Bend 2.0.40 pretty-printer's deep-Nat
+# stack limit for nested reports. Economics and proof statements are unchanged.
+def ops_bool_wire(value: Bool) -> String:
+  match value:
+    case True{}:
+      "1"
+    case False{}:
+      "0"
+
+def ops_margin_wire(value: Maybe<&2, Nat>) -> String:
+  match value:
+    case Some{n}:
+      Nat.show(n)
+    case None{}:
+      "NA"
+
+def ops_finish_wire(value: OpsFinish) -> String:
+  OpsFinish{a, b, c} = value
+  Nat.show(a) ++ "," ++ Nat.show(b) ++ "," ++ Nat.show(c)
+
+def ops_assessment_wire(value: OpsAssessment) -> String:
+  OpsAssessment{common, budget, timeline, funded, admitted, cost, fees, margin, finish} = value
+  ops_bool_wire(common) ++ "," ++ ops_bool_wire(budget) ++ "," ++ ops_bool_wire(timeline) ++ "," ++ ops_bool_wire(funded) ++ "," ++ ops_bool_wire(admitted) ++ "," ++ Nat.show(cost) ++ "," ++ Nat.show(fees) ++ "," ++ ops_margin_wire(margin) ++ "," ++ ops_finish_wire(finish)
+
+def ops_assessments_wire(values: List<&2, OpsAssessment>) -> String:
+  match values:
+    case Nil{}:
+      ""
+    case value <> rest:
+      ops_assessment_wire(value) ++ ";" ++ ops_assessments_wire(rest)
+
+# Reflection-friendly exact profit assertion; None is never treated as zero.
+def ops_profit_equals(value: Maybe<&2, Nat>, expected: Nat) -> Bool:
+  match value:
+    case Some{actual}:
+      Nat.is_eq(actual, expected)
+    case None{}:
+      False{}

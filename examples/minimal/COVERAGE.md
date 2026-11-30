@@ -46,9 +46,9 @@ acceptance for an unsupported profile, an active appeal, or unknown appeal statu
   and separate legal-fragment/procedure failure categories.
 - Deliberate mutations to the R1 bound, R2 two-waiver requirement and R3 paperwork
   requirement were each rejected by `LAWS.bend --check-only` in temporary copies.
-- Kernel `--verdict`: **not run; no kernel-verified coverage claimed**. Environment
-  recheck found no `lean` executable and no configured `BENDTT`. The installed
-  version's recorded kernel requirement is Lean 4.34.0 or a compatible built kernel.
+- Kernel `--verdict`: no kernel-verified coverage claimed. A later optimization
+  verification attempt on 30 November 2026 reached BendTT's infrastructure error:
+  `lean` was absent. Bend 2.0.40 requires Lean 4.34.0 or a compatible built kernel.
 
 [actual_results.json](actual_results.json) records observed vectors, witnesses,
 input hashes and source/model versions. [expected_results.json](expected_results.json)

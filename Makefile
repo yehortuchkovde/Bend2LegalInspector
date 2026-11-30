@@ -15,3 +15,4 @@ test:
 	$(BEND) tests.bend --check-only
 	python3 validate.py --test
 	python3 benchmark.py --check
+	python3 optimize.py --test

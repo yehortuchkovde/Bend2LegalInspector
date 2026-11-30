@@ -1,0 +1,108 @@
+{
+  "case_id": "OPS_TIGHT_BUDGET_V1",
+  "category": "THREE_JOBS_ONE_TEAM_TWO_MODES_V1",
+  "verdict": "NEEDS_REVIEW",
+  "business_outcome": "NO_FEASIBLE_SCHEDULE_IN_CATEGORY",
+  "common_checks": {
+    "A": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    },
+    "B": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    },
+    "C": {
+      "verdict": "PASS_SELECTED",
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      }
+    }
+  },
+  "ad_hoc_laws": {
+    "budget_cents": 75000,
+    "deadline_slots": {
+      "A": 2,
+      "B": 3,
+      "C": 5
+    },
+    "required_jobs": [
+      "A",
+      "B",
+      "C"
+    ],
+    "single_team": true,
+    "nonpreemptive": true,
+    "no_idle": true,
+    "standard_duration_slots": 2,
+    "expedited_duration_slots": 1,
+    "minimum_margin_cents": 0
+  },
+  "candidate": null,
+  "assessment": null,
+  "optimal_within_category": false,
+  "optimality_gap_cents": null,
+  "contribution_margin_cents": null,
+  "initial_assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": false,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": false,
+    "cost_cents": 120000,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 150000,
+    "finish_slots": {
+      "A": 1,
+      "B": 2,
+      "C": 3
+    }
+  },
+  "best_plan": null,
+  "best_assessment": null,
+  "saving_vs_initial_cents": null,
+  "certificate": "Checked separately by make prove; this invocation evaluates candidates.",
+  "calendar": {
+    "timezone": "UTC",
+    "window_start": "2026-12-03T09:00:00Z",
+    "slot_minutes": 60,
+    "slot_ends": [
+      "2026-12-03T10:00:00Z",
+      "2026-12-03T11:00:00Z",
+      "2026-12-03T12:00:00Z",
+      "2026-12-03T13:00:00Z",
+      "2026-12-03T14:00:00Z",
+      "2026-12-03T15:00:00Z"
+    ]
+  },
+  "versions": {
+    "case": "OPS_TIGHT_BUDGET_V1",
+    "rules": "OPS_TIGHT_BUDGET_RULES_V1",
+    "case_sha256": "501dca409895cfb78f69ce77267f17c1bc060c87322962140c3524befa9ecc7d",
+    "ad_hoc_laws_sha256": "4a6362bccf334abe71170bb912dbbb6c56ac35f4808b7c7d1747389f141b0e60",
+    "certificate_sha256": "779e0b6931972ada733ba92bb23094d0e5e3167005d8888adf301bf0058d6c53",
+    "binding_sha256": "a556d9272762571d454d4a80dd653f6d00591eb698417be4d84a3ca8fba70af3",
+    "model_sha256": "1fa5fe8069c73c4254d47d5d0cbe5fd39dc2c267693ae190f43111df9b288005",
+    "adapter_sha256": "7196dd450310caf1719106a04a4188433437b66b6f85b63207f84c2ffcbbff41"
+  },
+  "limits": [
+    "Maximum contribution margin only in the 48-schedule category and fixed case policy.",
+    "Fees/costs/durations, equal quality, supplied legal facts and other eligibility are synthetic/trusted assumptions.",
+    "No overhead/tax/risk model, real profitability claim, new legal coverage, payment authorisation or filing."
+  ],
+  "minimum_timely_cost_cents": 80000,
+  "budget_shortfall_cents": 5000,
+  "recommendation": "Management could consider a new policy with at least $50.00 more budget; the current case is not altered."
+}

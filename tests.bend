@@ -1,5 +1,8 @@
 import Base
 import ./main.bend as A
+import ./catalogue/optimization/month_close/case.bend as Ops_month_close
+import ./catalogue/optimization/early_close/case.bend as Ops_early_close
+import ./catalogue/optimization/tight_budget/case.bend as Ops_tight_budget
 
 # Synthetic examples; labels were fixed in examples/minimal/expected_results.json
 # before implementation. Each assertion covers ALL THREE results AND the verdict.
@@ -150,5 +153,37 @@ def test_usc29_1056_d_3_A_acme_duplicate_state():
 law test_usc29_1056_d_3_A_acme_unknown_payment:
   {A.validate_payments(True{}, None{}) == A.PaymentReport{A.RuleUnknown{}, A.RuleUnknown{}, A.RuleUnknown{}, A.RuleUnknown{}, A.RuleUnknown{}, A.Review{}} : A.PaymentReport}
 def test_usc29_1056_d_3_A_acme_unknown_payment():
+  {==}
+
+
+# Company catalogue: case-owned B1/T1/S1/F1/L1, not additional statutory rules.
+law test_ops_month_close_initial_complete_report:
+  {A.ops_assessment_wire(A.ops_assess(Ops_month_close.scenario(), Ops_month_close.initial())) == "1,1,1,1,1,120000,270000,150000,1,2,3" : String}
+def test_ops_month_close_initial_complete_report():
+  {==}
+
+law test_ops_month_close_proposed_complete_report:
+  {A.ops_assessment_wire(A.ops_assess(Ops_month_close.scenario(), Ops_month_close.proposed())) == "1,1,1,1,1,80000,270000,190000,2,3,5" : String}
+def test_ops_month_close_proposed_complete_report():
+  {==}
+
+law test_ops_early_close_initial_complete_report:
+  {A.ops_assessment_wire(A.ops_assess(Ops_early_close.scenario(), Ops_early_close.initial())) == "1,1,1,1,1,100000,270000,170000,1,3,4" : String}
+def test_ops_early_close_initial_complete_report():
+  {==}
+
+law test_ops_early_close_proposed_complete_report:
+  {A.ops_assessment_wire(A.ops_assess(Ops_early_close.scenario(), Ops_early_close.proposed())) == "1,1,1,1,1,90000,270000,180000,2,3,4" : String}
+def test_ops_early_close_proposed_complete_report():
+  {==}
+
+law test_ops_tight_budget_initial_complete_report:
+  {A.ops_assessment_wire(A.ops_assess(Ops_tight_budget.scenario(), Ops_tight_budget.initial())) == "1,0,1,1,0,120000,270000,150000,1,2,3" : String}
+def test_ops_tight_budget_initial_complete_report():
+  {==}
+
+law test_ops_tight_budget_proposed_complete_report:
+  {A.ops_assessment_wire(A.ops_assess(Ops_tight_budget.scenario(), Ops_tight_budget.proposed())) == "1,0,1,1,0,80000,270000,190000,2,3,5" : String}
+def test_ops_tight_budget_proposed_complete_report():
   {==}
 

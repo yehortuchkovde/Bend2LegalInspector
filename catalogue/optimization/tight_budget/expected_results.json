@@ -1,0 +1,13 @@
+{
+  "label_origin": "Manually computed before implementation from fixed costs and the declared 48-plan category, not validator output. Feasible counts are verified separately.",
+  "common_vector_per_job": {
+    "R1": "PASS",
+    "R2": "PASS",
+    "R3": "PASS"
+  },
+  "revenue_cents": 270000,
+  "outcome": "NO_FEASIBLE_SCHEDULE_IN_CATEGORY",
+  "minimum_timeline_feasible_cost_cents": 80000,
+  "budget_shortfall_cents": 5000,
+  "feasible_count": 0
+}
