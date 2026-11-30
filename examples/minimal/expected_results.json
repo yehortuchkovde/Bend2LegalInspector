@@ -1,0 +1,189 @@
+{
+  "rule_set_version": "DEMO_THREE_CHECKS_2026_11_30_V1",
+  "profile_id": "DEMO_MMC_STYLE_V1",
+  "input_schema_version": "MINIMAL_PROPOSAL_V1",
+  "label_origin": "Manually authored from the user-supplied predicates before implementing the validator; synthetic examples, not Marsh decisions.",
+  "rule_order": [
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "citations": {
+    "R1": "29 USC \u00a71056(d)(3)(D)(iii) (partial)",
+    "R2": "Marsh defined-benefit procedures, I.7, printed p.3",
+    "R3": "Marsh defined-benefit procedures, II.3, printed pp.8\u20139, paperwork note p.9"
+  },
+  "cases": {
+    "baseline": {
+      "mutation": {},
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "PASS_SELECTED",
+      "kind": "synthetic"
+    },
+    "violate_R1": {
+      "mutation": {
+        "proposal.new_monthly_award_cents": 70001
+      },
+      "vector": {
+        "R1": "FAIL",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "violate_R2": {
+      "mutation": {
+        "facts.appeal_window_expired": false
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "violate_R3": {
+      "mutation": {
+        "facts.election_paperwork_complete_and_received": false
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "FAIL"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "R1_boundary": {
+      "mutation": {
+        "proposal.new_monthly_award_cents": 70000
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "PASS_SELECTED",
+      "kind": "synthetic"
+    },
+    "R2_both_waivers": {
+      "mutation": {
+        "facts.appeal_window_expired": false,
+        "facts.participant_written_waiver_received": true,
+        "facts.recipient_written_waiver_received": true
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "PASS_SELECTED",
+      "kind": "synthetic"
+    },
+    "R2_participant_only": {
+      "mutation": {
+        "facts.appeal_window_expired": false,
+        "facts.participant_written_waiver_received": true
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "R2_recipient_only": {
+      "mutation": {
+        "facts.appeal_window_expired": false,
+        "facts.recipient_written_waiver_received": true
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "R1_unknown": {
+      "mutation": {
+        "facts.monthly_pension_cents": null
+      },
+      "vector": {
+        "R1": "NEEDS_REVIEW",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    },
+    "R2_unknown": {
+      "mutation": {
+        "facts.appeal_window_expired": null
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "NEEDS_REVIEW",
+        "R3": "PASS"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    },
+    "R3_unknown": {
+      "mutation": {
+        "facts.election_paperwork_complete_and_received": null
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "NEEDS_REVIEW"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    },
+    "active_appeal": {
+      "mutation": {
+        "facts.active_appeal": true
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    },
+    "active_appeal_unknown": {
+      "mutation": {
+        "facts.active_appeal": null
+      },
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    },
+    "unknown_and_failure": {
+      "mutation": {
+        "facts.monthly_pension_cents": null,
+        "facts.election_paperwork_complete_and_received": false
+      },
+      "vector": {
+        "R1": "NEEDS_REVIEW",
+        "R2": "PASS",
+        "R3": "FAIL"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    }
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "rule_set_version": "DEMO_THREE_CHECKS_2026_11_30_V1",
+  "verification_scope": "make prove and make test passed with Bend 2.0.40 --check-only; no kernel-verification claim",
+  "source_manifest": "sources/manifest.json",
+  "results": {
+    "baseline": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "PASS_SELECTED",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "3f1a64cfb5009e03dfc483c70609fceb86234c9c84cba9ab177c921fd7926656",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "dffd54b7a2107015e1b55fc4022221d1b824050ca3e6547d956ca94e67632a09"
+      }
+    },
+    "violate_R1": {
+      "vector": {
+        "R1": "FAIL",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [
+        {
+          "rule": "R1",
+          "citation": "29 USC \u00a71056(d)(3)(D)(iii) (partial)",
+          "url": "https://uscode.house.gov/us/usc/119-118/t29/s1056/",
+          "witness": {
+            "prior_award_cents": 30000,
+            "new_monthly_award_cents": 70001,
+            "monthly_pension_cents": 100000,
+            "combined_award_cents": 100001,
+            "excess_cents": 1
+          }
+        }
+      ],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "aeabfc7fdd2c1d918e8d0c0b0b14099622f7509de305cc04c50393d80ff89135",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "8bf50721b0f4266564ce6937c48780939a53b94aedc1901c7059d52f3822982b"
+      }
+    },
+    "violate_R2": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [
+        {
+          "rule": "R2",
+          "citation": "Marsh defined-benefit procedures I.7, printed p.3 (partial)",
+          "url": "https://clients.qdros.com/clients/mmc/db-procedures_1.29.2026.pdf#page=3",
+          "witness": {
+            "appeal_window_expired": false,
+            "participant_written_waiver_received": false,
+            "recipient_written_waiver_received": false
+          }
+        }
+      ],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "e518150b5eac95c8dd2e1214c642eddd8a30d2a541220a5ec558d31202780523",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "b87215c6f23ade321fa9e01712ee4b52f7fd20adbb3e6f7bf78fc231d0fe2d42"
+      }
+    },
+    "violate_R3": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "FAIL"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [
+        {
+          "rule": "R3",
+          "citation": "Marsh defined-benefit procedures II.3, pp.8\u20139, paperwork note p.9 (partial)",
+          "url": "https://clients.qdros.com/clients/mmc/db-procedures_1.29.2026.pdf#page=9",
+          "witness": {
+            "election_paperwork_complete_and_received": false
+          }
+        }
+      ],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "890a16cdc32a037bd7c694d2ca460d99c6f21d2befa89a57d9e11790bdc09b98",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "667595303fdef0887edd16718e09bea0cd2e634c1ff4428bd07c61417541123e"
+      }
+    },
+    "R1_boundary": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "PASS_SELECTED",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "ce92aa562fc94ade1480c3575965438a39375ea269810d5d95f78069c47790a0",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "aaa8e7ffef1aa056c6b42ed3c1f61d5e9bf467795c23fc6d3d3987a98e28c552"
+      }
+    },
+    "R2_both_waivers": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "PASS_SELECTED",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "6af5dca8c7834de4a68354bd9da7f80ae5c1a514a1126c943ace151adb7a49c1",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "22f786c8055175ed03eed0c7327a05338c9c27a18ec84a1b7dd12793809c156a"
+      }
+    },
+    "R2_participant_only": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [
+        {
+          "rule": "R2",
+          "citation": "Marsh defined-benefit procedures I.7, printed p.3 (partial)",
+          "url": "https://clients.qdros.com/clients/mmc/db-procedures_1.29.2026.pdf#page=3",
+          "witness": {
+            "appeal_window_expired": false,
+            "participant_written_waiver_received": true,
+            "recipient_written_waiver_received": false
+          }
+        }
+      ],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "ebaf7cc733ecfe4379fc66858b1ce54418f56aaa6abbdc9f4a90633b7e2b9230",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "5f5cec0d86c40fb54d455bb9f1cf78259ab38fb5c07e8a603d3283ff6fe03b6e"
+      }
+    },
+    "R2_recipient_only": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "FAIL",
+        "R3": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [
+        {
+          "rule": "R2",
+          "citation": "Marsh defined-benefit procedures I.7, printed p.3 (partial)",
+          "url": "https://clients.qdros.com/clients/mmc/db-procedures_1.29.2026.pdf#page=3",
+          "witness": {
+            "appeal_window_expired": false,
+            "participant_written_waiver_received": false,
+            "recipient_written_waiver_received": true
+          }
+        }
+      ],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "cd26ae2db372b10f10d4f9ef9bff0e0131e0e1e0a6d40d95febf1b5a504e3e39",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "3f0866e5d3cca5a52844739e3de74a1f864d845460192d7719d1d56326d1d2be"
+      }
+    },
+    "R1_unknown": {
+      "vector": {
+        "R1": "NEEDS_REVIEW",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [
+        "unknown required fact: facts.monthly_pension_cents"
+      ],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "ff9ed16c7f6f08ee160ee9440935cd50f81377b14ae2ea61b13b37e4102e5035",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "706b6e93c6ed51a2c4d2d77ffc348524b2d56b0c9f44fbd914c9b8c66fae6eaf"
+      }
+    },
+    "R2_unknown": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "NEEDS_REVIEW",
+        "R3": "PASS"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [
+        "unknown required fact: facts.appeal_window_expired"
+      ],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "816ab4da0feb1c76225df0f10dd192e8fadccba705f5d4efbe6347f8350ab826",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "637ba555bbc599dca3910ea5490e584f96f60f0913275010e2655940037f76fa"
+      }
+    },
+    "R3_unknown": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "NEEDS_REVIEW"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [
+        "unknown required fact: facts.election_paperwork_complete_and_received"
+      ],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "f6a88cbd24f74b45b5d04aa67676ec8167403535c44236e1c30f81ab0be0c245",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "195634393e183fc6df22b358e7d06443995159b9eb638cb6c20c06624fa59b93"
+      }
+    },
+    "active_appeal": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [
+        "active appeal unsupported: Marsh I.8 is outside this model"
+      ],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "6831166e9713dd7fa687b62e1815db4c704e2ec299e6a1fa6cebf005949f0307",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "4bd73c31835c1671c2bd288cceef3c4029fdfaa70c05b6f5318a1524afbe2c46"
+      }
+    },
+    "active_appeal_unknown": {
+      "vector": {
+        "R1": "PASS",
+        "R2": "PASS",
+        "R3": "PASS"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [
+        "unknown required fact: facts.active_appeal"
+      ],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "97b31d07bf902415742ad28c4fdda745ecc35d0ba060a1551c285068217f4d50",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "2c74093301eb1f46e89b4f0a90018876c88dadd65880e391778fc271fd4c6571"
+      }
+    },
+    "unknown_and_failure": {
+      "vector": {
+        "R1": "NEEDS_REVIEW",
+        "R2": "PASS",
+        "R3": "FAIL"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "commencement_procedure_failures": [
+        {
+          "rule": "R3",
+          "citation": "Marsh defined-benefit procedures II.3, pp.8\u20139, paperwork note p.9 (partial)",
+          "url": "https://clients.qdros.com/clients/mmc/db-procedures_1.29.2026.pdf#page=9",
+          "witness": {
+            "election_paperwork_complete_and_received": false
+          }
+        }
+      ],
+      "review_reasons": [
+        "unknown required fact: facts.monthly_pension_cents"
+      ],
+      "versions": {
+        "rule_set": "DEMO_THREE_CHECKS_2026_11_30_V1",
+        "profile": "DEMO_MMC_STYLE_V1",
+        "submitted_profile": "DEMO_MMC_STYLE_V1",
+        "input_schema": "MINIMAL_PROPOSAL_V1",
+        "input_sha256": "190ac7399947ad9001b1020e8942618dbb172cabe5206ec06620be99a3320df3",
+        "rules_sha256": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+        "adapter_sha256": "0215c5234ea15f8aeaa1d1e2423f2576e7b7bb6c85fd1d8f55c7c163e675cdf1",
+        "sources_manifest_sha256": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+        "implementation_sha256": "1e67a0d497003963990f9607041721298708d0a3b7e288a80c1ee58d1155aba5",
+        "laws_sha256": "c76dc5d4d74808c88fb04e28e449c36ec0404eaad7374b19f7bb2490a0a02236",
+        "encoded_bend_sha256": "87bc41f2c34607ca5e983922627ea68a154e0ecbc788a78ed4e6d4aca93b175e"
+      }
+    }
+  }
+}

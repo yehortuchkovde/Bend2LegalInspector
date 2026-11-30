@@ -1,0 +1,28 @@
+{
+  "rule_set_version": "DEMO_THREE_CHECKS_2026_11_30_V1",
+  "sources": [
+    {
+      "file": "usc29-1056.html",
+      "url": "https://uscode.house.gov/us/usc/119-118/t29/s1056/",
+      "publisher_version": "OLRC text through Public Law 119-120 (2026-10-07)",
+      "retrieved_at_utc": "2026-11-30T19:53:56.605461+00:00",
+      "sha256": "0fefa166d6973058794a8d15618327c6f25a8b28a2069f24048a536a7e4fd725"
+    },
+    {
+      "file": "usc29-1056-2024.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/pdf/USCODE-2024-title29-chap18-subchapI-subtitleB-part2-sec1056.pdf",
+      "publisher_version": "2024 US Code, Title 29, printed p.433; comparison",
+      "retrieved_at_utc": "2026-11-30T19:53:56.605601+00:00",
+      "sha256": "c66adeecbb47abaa064052f0e8e00ab1b7ec2dd24b0a4a207ed4501f1b426e21"
+    },
+    {
+      "file": "mmc-db-procedures-2026-01-29.pdf",
+      "url": "https://clients.qdros.com/clients/mmc/db-procedures_1.29.2026.pdf",
+      "publisher_version": "Filename labelled 2026-01-29; 9 printed pages; applicable effective date not independently established",
+      "retrieved_at_utc": "2026-11-30T19:53:56.605780+00:00",
+      "sha256": "f066c7a07d2fda18c79327d0b4015571d87f4002d348d6b4159aa43ffd78c0c8"
+    }
+  ],
+  "reconciliation": "Selected (D)(iii) wording agrees between the retrieved OLRC text and the 2024 codified PDF. Surrounding (D)(i)\u2013(ii) and (E) remain excluded. 2022 amendment notes concern State/Tribal language elsewhere, not this selected fragment. No previously captured hashes were supplied for a byte comparison.",
+  "change_policy": "Changed bytes require human review, an explicit rule-set version, and a coverage delta before reusing certificates."
+}
