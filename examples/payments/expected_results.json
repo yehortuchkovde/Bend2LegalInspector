@@ -1,0 +1,326 @@
+{
+  "rule_set_version": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+  "profile_id": "ACME_SHARED_V1",
+  "input_schema_version": "STATE_PAYMENTS_V1",
+  "label_origin": "Manually authored mutations and full-vector labels before the payment implementation; synthetic, not employer decisions.",
+  "citations": {
+    "R1": "29 USC 1056(d)(3)(D)(iii), partial",
+    "A_PRIOR": "29 USC 1056(d)(3)(A), conditional fixed-profile implementation",
+    "A_NEW": "29 USC 1056(d)(3)(A), conditional new-order implementation",
+    "A_TOTAL": "29 USC 1056(d)(3)(A) plus fictional Acme residual/whole-stream term",
+    "STATES": "Input completeness/uniqueness guard, not a legal prohibition"
+  },
+  "cases": {
+    "baseline": {
+      "mutations": [],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "PASS_SELECTED",
+      "kind": "synthetic"
+    },
+    "prior_diverted_correct_total": {
+      "mutations": [
+        [
+          "proposal.from_start_payments.0.prior_cents",
+          0
+        ],
+        [
+          "proposal.from_start_payments.0.member_cents",
+          50000
+        ]
+      ],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "FAIL",
+        "A_NEW": "PASS",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "new_underpaid_correct_total": {
+      "mutations": [
+        [
+          "proposal.from_start_payments.0.new_cents",
+          49999
+        ],
+        [
+          "proposal.from_start_payments.0.member_cents",
+          20001
+        ]
+      ],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "FAIL",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "total_excess": {
+      "mutations": [
+        [
+          "proposal.from_start_payments.0.member_cents",
+          20001
+        ]
+      ],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "FAIL",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "new_paid_before_start": {
+      "mutations": [
+        [
+          "proposal.before_start_payments.0.new_cents",
+          1
+        ],
+        [
+          "proposal.before_start_payments.0.member_cents",
+          69999
+        ]
+      ],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "FAIL",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "recipient_dead_still_paid": {
+      "mutations": [
+        [
+          "proposal.from_start_payments.1.new_cents",
+          1
+        ],
+        [
+          "proposal.from_start_payments.1.member_cents",
+          69999
+        ]
+      ],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "FAIL",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "member_dead_still_paid": {
+      "mutations": [
+        [
+          "proposal.from_start_payments.4.member_cents",
+          1
+        ]
+      ],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "FAIL",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "kind": "synthetic"
+    },
+    "missing_state": {
+      "mutations": [
+        [
+          "proposal.from_start_payments",
+          [
+            {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": true,
+              "member_cents": 20000,
+              "prior_cents": 30000,
+              "new_cents": 50000
+            },
+            {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": false,
+              "member_cents": 70000,
+              "prior_cents": 30000,
+              "new_cents": 0
+            },
+            {
+              "member_alive": true,
+              "prior_alive": false,
+              "new_alive": true,
+              "member_cents": 50000,
+              "prior_cents": 0,
+              "new_cents": 50000
+            },
+            {
+              "member_alive": true,
+              "prior_alive": false,
+              "new_alive": false,
+              "member_cents": 100000,
+              "prior_cents": 0,
+              "new_cents": 0
+            },
+            {
+              "member_alive": false,
+              "prior_alive": true,
+              "new_alive": true,
+              "member_cents": 0,
+              "prior_cents": 0,
+              "new_cents": 0
+            },
+            {
+              "member_alive": false,
+              "prior_alive": true,
+              "new_alive": false,
+              "member_cents": 0,
+              "prior_cents": 0,
+              "new_cents": 0
+            },
+            {
+              "member_alive": false,
+              "prior_alive": false,
+              "new_alive": true,
+              "member_cents": 0,
+              "prior_cents": 0,
+              "new_cents": 0
+            }
+          ]
+        ]
+      ],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "PASS",
+        "STATES": "NEEDS_REVIEW"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    },
+    "duplicate_state": {
+      "mutations": [
+        [
+          "proposal.from_start_payments",
+          [
+            {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": true,
+              "member_cents": 20000,
+              "prior_cents": 30000,
+              "new_cents": 50000
+            },
+            {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": false,
+              "member_cents": 70000,
+              "prior_cents": 30000,
+              "new_cents": 0
+            },
+            {
+              "member_alive": true,
+              "prior_alive": false,
+              "new_alive": true,
+              "member_cents": 50000,
+              "prior_cents": 0,
+              "new_cents": 50000
+            },
+            {
+              "member_alive": true,
+              "prior_alive": false,
+              "new_alive": false,
+              "member_cents": 100000,
+              "prior_cents": 0,
+              "new_cents": 0
+            },
+            {
+              "member_alive": false,
+              "prior_alive": true,
+              "new_alive": true,
+              "member_cents": 0,
+              "prior_cents": 0,
+              "new_cents": 0
+            },
+            {
+              "member_alive": false,
+              "prior_alive": true,
+              "new_alive": false,
+              "member_cents": 0,
+              "prior_cents": 0,
+              "new_cents": 0
+            },
+            {
+              "member_alive": false,
+              "prior_alive": false,
+              "new_alive": true,
+              "member_cents": 0,
+              "prior_cents": 0,
+              "new_cents": 0
+            },
+            {
+              "member_alive": false,
+              "prior_alive": false,
+              "new_alive": false,
+              "member_cents": 0,
+              "prior_cents": 0,
+              "new_cents": 0
+            },
+            {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": true,
+              "member_cents": 20000,
+              "prior_cents": 30000,
+              "new_cents": 50000
+            }
+          ]
+        ]
+      ],
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "PASS",
+        "STATES": "NEEDS_REVIEW"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    },
+    "unknown_payment": {
+      "mutations": [
+        [
+          "proposal.from_start_payments.0.member_cents",
+          null
+        ]
+      ],
+      "vector": {
+        "R1": "NEEDS_REVIEW",
+        "A_PRIOR": "NEEDS_REVIEW",
+        "A_NEW": "NEEDS_REVIEW",
+        "A_TOTAL": "NEEDS_REVIEW",
+        "STATES": "NEEDS_REVIEW"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "kind": "synthetic"
+    }
+  }
+}

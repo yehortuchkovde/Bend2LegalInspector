@@ -1,5 +1,9 @@
 # Three-check slice: coverage and verification
 
+This records the original three-check profile. The later fictional Acme payment
+extension is documented separately in [../payments/COVERAGE.md](../payments/COVERAGE.md).
+Its payment-table coverage does not expand this demonstration's Marsh coverage.
+
 Rule set `DEMO_THREE_CHECKS_2026_11_30_V1`; profile `DEMO_MMC_STYLE_V1`;
 input schema `MINIMAL_PROPOSAL_V1`. Source bytes, retrieval timestamps, publisher
 versions and SHA-256 are in [sources/manifest.json](sources/manifest.json).

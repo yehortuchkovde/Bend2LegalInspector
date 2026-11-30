@@ -1,16 +1,22 @@
 # Bend2LegalInspector
 
-Minimal validator for three selected pension-order/payment constraints.
-Scope and fixed wording: [examples/minimal/CUSTOM_RULES.md](examples/minimal/CUSTOM_RULES.md).
+Validator for selected pension-order/payment constraints, with two explicit demo profiles.
+Scope: [three-check demo](examples/minimal/CUSTOM_RULES.md) and
+[fictional Acme payment tables](examples/payments/CUSTOM_RULES.md).
 
-**Covered:** Prior-award protection (R1), appeal expiry or both waivers (R2), and
-completed/received election paperwork (R3). Universal soundness/completeness,
-acceptance as their conjunction, unknown-input handling, and 14 full-vector
-fixtures pass Bend's built-in checker. Each source paragraph remains partially covered.
+**Covered:** The original prior-award/appeal/paperwork checks, plus actual prior/new
+payments and total allocation in all eight life states, before and from the new
+start. Universal proofs connect accepted tables to every supported monthly period.
+Missing/duplicate states and unknown facts require review. Legal coverage is partial.
+
+**Benchmark:** [Balanced Exact Validation](benchmarks/README.md) measures complete
+vectors and verdicts across 263 frozen synthetic cases. Current score: 100%, zero
+false passes. Public regulatory-example coverage is **0/9**; this is synthetic
+conformance, not real-world legal accuracy or evidence of superiority to other software.
 
 **Future iterations:** Calendar calculations and active appeals; remaining
-qualification, benefit-form and actuarial rules; actual payments across all eight
-life states; a complete employer profile and jurisdiction-specific filing checks.
+qualification, benefit-form and actuarial rules; faithfully encoded public examples
+and independently reviewed real cases; a complete employer profile and jurisdiction-specific filing checks.
 Also strengthen document-to-JSON fidelity and evidence validation, and run kernel verification.
 
 **Key insights:** Keep reference facts separate from proposals and legal failures
@@ -28,6 +34,7 @@ make setup   # install Bend locally; inspect before running, since it can update
 make prove   # check the implementation and all declared proofs
 make test    # check Bend examples and the actual JSON fixtures
 python3 validate.py examples/minimal/proposal.json
+python3 validate.py examples/payments/proposal.json
 ```
 
 `prove` uses Bend's built-in checker with `--check-only`. It checks types,
@@ -40,6 +47,10 @@ Inspect [the proposal](examples/minimal/proposal.json), [labelled cases](example
 [independently authored expectations](examples/minimal/expected_results.json),
 and [coverage/verification](examples/minimal/COVERAGE.md). The demonstration is
 not a complete Marsh plan profile or a check of all law.
+The [payment extension](examples/payments/COVERAGE.md) uses fictional Acme terms;
+its broader payment checks do not expand Marsh coverage. Benchmark data, independent
+label provenance, observed predictions and remaining public-example gaps are in
+[benchmarks/](benchmarks/README.md).
 
 Setup uses the [official Bend installer](https://bend-lang.com/install.sh), which
 requires Linux or macOS, `curl`, `tar`, and `sha256sum` or `shasum`.

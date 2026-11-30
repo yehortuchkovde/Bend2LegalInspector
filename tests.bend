@@ -89,3 +89,66 @@ law test_selected_R1_R2_R3_unknown_and_failure:
 def test_selected_R1_R2_R3_unknown_and_failure():
   {==}
 
+
+# Synthetic Acme cases: 29 USC 1056(d)(3)(A)/(D)(iii) and fixed Acme terms.
+# Labels in examples/payments/expected_results.json were authored before implementation.
+# Fixture: examples/payments/cases/baseline.json
+law test_usc29_1056_d_3_A_acme_baseline:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 20000n, 30000n, 50000n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}]}}) == A.PaymentReport{A.RulePass{}, A.RulePass{}, A.RulePass{}, A.RulePass{}, A.RulePass{}, A.PassSelected{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_baseline():
+  {==}
+
+# Fixture: examples/payments/cases/prior_diverted_correct_total.json
+law test_usc29_1056_d_3_A_acme_prior_diverted_correct_total:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}]}}) == A.PaymentReport{A.RulePass{}, A.RuleFail{}, A.RulePass{}, A.RulePass{}, A.RulePass{}, A.Failed{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_prior_diverted_correct_total():
+  {==}
+
+# Fixture: examples/payments/cases/new_underpaid_correct_total.json
+law test_usc29_1056_d_3_A_acme_new_underpaid_correct_total:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 20001n, 30000n, 49999n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}]}}) == A.PaymentReport{A.RulePass{}, A.RulePass{}, A.RuleFail{}, A.RulePass{}, A.RulePass{}, A.Failed{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_new_underpaid_correct_total():
+  {==}
+
+# Fixture: examples/payments/cases/total_excess.json
+law test_usc29_1056_d_3_A_acme_total_excess:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 20001n, 30000n, 50000n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}]}}) == A.PaymentReport{A.RulePass{}, A.RulePass{}, A.RulePass{}, A.RuleFail{}, A.RulePass{}, A.Failed{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_total_excess():
+  {==}
+
+# Fixture: examples/payments/cases/new_paid_before_start.json
+law test_usc29_1056_d_3_A_acme_new_paid_before_start:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 69999n, 30000n, 1n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 20000n, 30000n, 50000n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}]}}) == A.PaymentReport{A.RulePass{}, A.RulePass{}, A.RuleFail{}, A.RulePass{}, A.RulePass{}, A.Failed{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_new_paid_before_start():
+  {==}
+
+# Fixture: examples/payments/cases/recipient_dead_still_paid.json
+law test_usc29_1056_d_3_A_acme_recipient_dead_still_paid:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 20000n, 30000n, 50000n}, A.StatePayment{A.Lives110{}, 69999n, 30000n, 1n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}]}}) == A.PaymentReport{A.RulePass{}, A.RulePass{}, A.RuleFail{}, A.RulePass{}, A.RulePass{}, A.Failed{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_recipient_dead_still_paid():
+  {==}
+
+# Fixture: examples/payments/cases/member_dead_still_paid.json
+law test_usc29_1056_d_3_A_acme_member_dead_still_paid:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 20000n, 30000n, 50000n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 1n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}]}}) == A.PaymentReport{A.RulePass{}, A.RulePass{}, A.RulePass{}, A.RuleFail{}, A.RulePass{}, A.Failed{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_member_dead_still_paid():
+  {==}
+
+# Fixture: examples/payments/cases/missing_state.json
+law test_usc29_1056_d_3_A_acme_missing_state:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 20000n, 30000n, 50000n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}]}}) == A.PaymentReport{A.RulePass{}, A.RulePass{}, A.RulePass{}, A.RulePass{}, A.RuleUnknown{}, A.Review{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_missing_state():
+  {==}
+
+# Fixture: examples/payments/cases/duplicate_state.json
+law test_usc29_1056_d_3_A_acme_duplicate_state:
+  {A.validate_payments(True{}, Some{A.PaymentInput{100000n, 30000n, 50000n, 3n, [A.StatePayment{A.Lives111{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}], [A.StatePayment{A.Lives111{}, 20000n, 30000n, 50000n}, A.StatePayment{A.Lives110{}, 70000n, 30000n, 0n}, A.StatePayment{A.Lives101{}, 50000n, 0n, 50000n}, A.StatePayment{A.Lives100{}, 100000n, 0n, 0n}, A.StatePayment{A.Lives011{}, 0n, 0n, 0n}, A.StatePayment{A.Lives010{}, 0n, 0n, 0n}, A.StatePayment{A.Lives001{}, 0n, 0n, 0n}, A.StatePayment{A.Lives000{}, 0n, 0n, 0n}, A.StatePayment{A.Lives111{}, 20000n, 30000n, 50000n}]}}) == A.PaymentReport{A.RulePass{}, A.RulePass{}, A.RulePass{}, A.RulePass{}, A.RuleUnknown{}, A.Review{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_duplicate_state():
+  {==}
+
+# Fixture: examples/payments/cases/unknown_payment.json
+law test_usc29_1056_d_3_A_acme_unknown_payment:
+  {A.validate_payments(True{}, None{}) == A.PaymentReport{A.RuleUnknown{}, A.RuleUnknown{}, A.RuleUnknown{}, A.RuleUnknown{}, A.RuleUnknown{}, A.Review{}} : A.PaymentReport}
+def test_usc29_1056_d_3_A_acme_unknown_payment():
+  {==}
+

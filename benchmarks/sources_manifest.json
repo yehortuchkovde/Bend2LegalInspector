@@ -1,0 +1,34 @@
+{
+  "retrieved_at_utc": "2026-11-30T20:25:19.066066+00:00",
+  "search_conclusion": "No usable labelled full-order/payment dataset identified in this limited search; not a claim that none exists.",
+  "queries": [
+    "QDRO dataset annotated qualified domestic relations order validation benchmark cases",
+    "qualified domestic relations order public dataset qualification decisions examples 2530.206",
+    "site:huggingface.co/datasets QDRO",
+    "site:catalog.data.gov qualified domestic relations order dataset",
+    "site:github.com QDRO dataset benchmark"
+  ],
+  "registry_search": {
+    "url": "https://huggingface.co/api/datasets?search=qdro&limit=100",
+    "result": "Two Q-Drone robotics datasets; both irrelevant to domestic relations orders."
+  },
+  "sources": [
+    {
+      "file": "sources/cfr29-2530-206-2025.xml",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol9/xml/CFR-2025-title29-vol9-sec2530-206.xml",
+      "publisher_version": "2025 annual CFR, title 29, vol.9, section 2530.206",
+      "sha256": "492c8db2beb14a492b975e40cb1a732591d7f6a61c15af06b7c782d726542141"
+    },
+    {
+      "file": "sources/huggingface-qdro-search.json",
+      "url": "https://huggingface.co/api/datasets?search=qdro&limit=100",
+      "publisher_version": "Search snapshot only; not a legal source",
+      "sha256": "ed3ad03edfc2437e3ad1000cd0a46b329caba501e2054fc3341a3896c74cc65a"
+    }
+  ],
+  "current_comparison": {
+    "url": "https://www.ecfr.gov/current/title-29/section-2530.206",
+    "displayed_currency": "2026-11-24",
+    "method": "Read all nine examples through web retrieval and compared their selected conclusions with the 2025 annual XML. Direct curl returned an access page, which was discarded; no hash of current substantive bytes is claimed."
+  }
+}

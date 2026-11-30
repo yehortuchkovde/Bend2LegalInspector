@@ -7,7 +7,7 @@ Build a **validator** for a supplied pension-order/payment proposal. A successfu
 1. Read [human/PROBLEM_FRAMING.md](human/PROBLEM_FRAMING.md) and [human/INPUT-OUTPUT.md](human/INPUT-OUTPUT.md). Preserve their distinction between fixed facts, the draft order and candidate payments.
 2. Read [antihuman/FORMALIZE_RULES.md](antihuman/FORMALIZE_RULES.md), [FILING.md](antihuman/FILING.md) and, for the real employer example, [FORMALIZE_CUSTOM_RULES.md](antihuman/FORMALIZE_CUSTOM_RULES.md).
 3. Run `./.tools/bend/bin/bend version` and `./.tools/bend/bin/bend guide`. Read relevant definitions with `bend base Nat`, `bend base Bool`, etc., using that local executable. If missing, inspect `make setup` before running it. Do not silently update the compiler.
-4. Inspect existing code and checks. The current aggregation example is illustrative; its proofs provide **no legal-rule coverage**.
+4. Inspect existing code and checks. Selected coverage is documented in `examples/minimal/COVERAGE.md` and `examples/payments/COVERAGE.md`; neither demonstration is a complete legal or real-employer profile. Benchmark results in `benchmarks/` measure synthetic conformance, not real-world legal accuracy.
 
 ## Files and iteration
 

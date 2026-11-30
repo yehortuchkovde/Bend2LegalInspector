@@ -1,0 +1,619 @@
+{
+  "dataset_version": "QDRO_CONFORMANCE_V2",
+  "dataset_sha256": "93f4326e742e44a9168a470483cc1daff66c4de79a40666f283999ce068431f3",
+  "dataset_manifest_sha256": "2b6923665a34a4401a1f7b3febb80ce1bf1d7cd1d7c629aaa775c8dc2e7306b6",
+  "case_count": 263,
+  "metric": "Balanced Exact Validation (BEV), project-defined synthetic conformance metric",
+  "scores": {
+    "balanced_exact_validation": 1.0,
+    "class_counts": {
+      "PASS_SELECTED": 27,
+      "FAIL": 162,
+      "NEEDS_REVIEW": 74
+    },
+    "exact_counts": {
+      "PASS_SELECTED": 27,
+      "FAIL": 162,
+      "NEEDS_REVIEW": 74
+    },
+    "per_class_exact_rate": {
+      "PASS_SELECTED": 1.0,
+      "FAIL": 1.0,
+      "NEEDS_REVIEW": 1.0
+    },
+    "overall_exact_rate": 1.0,
+    "false_passes": 0,
+    "false_pass_rate": 0.0,
+    "false_rejections_of_passing_cases": 0,
+    "unnecessary_reviews": 0,
+    "decidable_case_coverage": 1.0,
+    "infrastructure_errors": 0,
+    "confusion_matrix": {
+      "PASS_SELECTED": {
+        "PASS_SELECTED": 27,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 0
+      },
+      "FAIL": {
+        "PASS_SELECTED": 0,
+        "FAIL": 162,
+        "NEEDS_REVIEW": 0
+      },
+      "NEEDS_REVIEW": {
+        "PASS_SELECTED": 0,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 74
+      }
+    }
+  },
+  "constant_baselines": {
+    "always_review": {
+      "balanced_exact_validation": 0.15315315315315317,
+      "class_counts": {
+        "PASS_SELECTED": 27,
+        "FAIL": 162,
+        "NEEDS_REVIEW": 74
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 0,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 34
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 0.0,
+        "FAIL": 0.0,
+        "NEEDS_REVIEW": 0.4594594594594595
+      },
+      "overall_exact_rate": 0.12927756653992395,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 189,
+      "decidable_case_coverage": 0.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 27
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 162
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 74
+        }
+      }
+    },
+    "always_pass": {
+      "balanced_exact_validation": 0.3333333333333333,
+      "class_counts": {
+        "PASS_SELECTED": 27,
+        "FAIL": 162,
+        "NEEDS_REVIEW": 74
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 27,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 0
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 1.0,
+        "FAIL": 0.0,
+        "NEEDS_REVIEW": 0.0
+      },
+      "overall_exact_rate": 0.10266159695817491,
+      "false_passes": 236,
+      "false_pass_rate": 1.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 27,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 162,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 74,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        }
+      }
+    },
+    "always_fail": {
+      "balanced_exact_validation": 0.006172839506172839,
+      "class_counts": {
+        "PASS_SELECTED": 27,
+        "FAIL": 162,
+        "NEEDS_REVIEW": 74
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 0,
+        "FAIL": 3,
+        "NEEDS_REVIEW": 0
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 0.0,
+        "FAIL": 0.018518518518518517,
+        "NEEDS_REVIEW": 0.0
+      },
+      "overall_exact_rate": 0.011406844106463879,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 27,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 0,
+          "FAIL": 27,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 162,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 74,
+          "NEEDS_REVIEW": 0
+        }
+      }
+    }
+  },
+  "per_family": {
+    "coupled_capacity": {
+      "balanced_exact_validation": null,
+      "class_counts": {
+        "FAIL": 1
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 0,
+        "FAIL": 1,
+        "NEEDS_REVIEW": 0
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": null,
+        "FAIL": 1.0,
+        "NEEDS_REVIEW": null
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 1,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        }
+      }
+    },
+    "gate_combinations": {
+      "balanced_exact_validation": null,
+      "class_counts": {
+        "FAIL": 38,
+        "PASS_SELECTED": 10
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 10,
+        "FAIL": 38,
+        "NEEDS_REVIEW": 0
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 1.0,
+        "FAIL": 1.0,
+        "NEEDS_REVIEW": null
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 10,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 38,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        }
+      }
+    },
+    "minimal_hand_labelled": {
+      "balanced_exact_validation": 1.0,
+      "class_counts": {
+        "PASS_SELECTED": 3,
+        "NEEDS_REVIEW": 6,
+        "FAIL": 5
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 3,
+        "FAIL": 5,
+        "NEEDS_REVIEW": 6
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 1.0,
+        "FAIL": 1.0,
+        "NEEDS_REVIEW": 1.0
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 3,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 5,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 6
+        }
+      }
+    },
+    "payment_boundaries": {
+      "balanced_exact_validation": null,
+      "class_counts": {
+        "PASS_SELECTED": 6
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 6,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 0
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 1.0,
+        "FAIL": null,
+        "NEEDS_REVIEW": null
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": null,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 6,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        }
+      }
+    },
+    "payment_mutations": {
+      "balanced_exact_validation": null,
+      "class_counts": {
+        "PASS_SELECTED": 1,
+        "FAIL": 112
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 1,
+        "FAIL": 112,
+        "NEEDS_REVIEW": 0
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 1.0,
+        "FAIL": 1.0,
+        "NEEDS_REVIEW": null
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 1,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 112,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        }
+      }
+    },
+    "payments_hand_labelled": {
+      "balanced_exact_validation": 1.0,
+      "class_counts": {
+        "PASS_SELECTED": 1,
+        "NEEDS_REVIEW": 3,
+        "FAIL": 6
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 1,
+        "FAIL": 6,
+        "NEEDS_REVIEW": 3
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 1.0,
+        "FAIL": 1.0,
+        "NEEDS_REVIEW": 1.0
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 1,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 6,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 3
+        }
+      }
+    },
+    "period_selection": {
+      "balanced_exact_validation": null,
+      "class_counts": {
+        "PASS_SELECTED": 4
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 4,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 0
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 1.0,
+        "FAIL": null,
+        "NEEDS_REVIEW": null
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": null,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 4,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        }
+      }
+    },
+    "state_completeness": {
+      "balanced_exact_validation": null,
+      "class_counts": {
+        "NEEDS_REVIEW": 32
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 0,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 32
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": null,
+        "FAIL": null,
+        "NEEDS_REVIEW": 1.0
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": null,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 32
+        }
+      }
+    },
+    "state_permutation": {
+      "balanced_exact_validation": null,
+      "class_counts": {
+        "PASS_SELECTED": 2
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 2,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 0
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": 1.0,
+        "FAIL": null,
+        "NEEDS_REVIEW": null
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": null,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": 1.0,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 2,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        }
+      }
+    },
+    "unknown_inputs": {
+      "balanced_exact_validation": null,
+      "class_counts": {
+        "NEEDS_REVIEW": 33
+      },
+      "exact_counts": {
+        "PASS_SELECTED": 0,
+        "FAIL": 0,
+        "NEEDS_REVIEW": 33
+      },
+      "per_class_exact_rate": {
+        "PASS_SELECTED": null,
+        "FAIL": null,
+        "NEEDS_REVIEW": 1.0
+      },
+      "overall_exact_rate": 1.0,
+      "false_passes": 0,
+      "false_pass_rate": 0.0,
+      "false_rejections_of_passing_cases": 0,
+      "unnecessary_reviews": 0,
+      "decidable_case_coverage": null,
+      "infrastructure_errors": 0,
+      "confusion_matrix": {
+        "PASS_SELECTED": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "FAIL": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 0
+        },
+        "NEEDS_REVIEW": {
+          "PASS_SELECTED": 0,
+          "FAIL": 0,
+          "NEEDS_REVIEW": 33
+        }
+      }
+    }
+  },
+  "public_examples": {
+    "source": "29 CFR 2530.206(b)(2), (c)(2), (d)(2)",
+    "total": 9,
+    "faithfully_encoded": 0,
+    "coverage": 0.0,
+    "accuracy": null,
+    "explicit_failure_labels": 3,
+    "partial_conclusion_labels": 6,
+    "reason": "Three explicit primary-scenario failures and six partial conclusions; no faithful encodings for the current pension models. Excluded from synthetic accuracy."
+  },
+  "failure_witness_case_count": 163,
+  "failure_category_errors": 0,
+  "failure_witness_coverage": 1.0,
+  "version_hashes": {
+    "main.bend": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+    "LAWS.bend": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+    "validate.py": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+    "benchmark.py": "f3ab64de315e5826c3bff0f9412e8e74ce3e68fbc2309c8a2a1d29e1e54e25d6"
+  },
+  "profile_and_source_hashes": {
+    "examples/minimal/CUSTOM_RULES.md": "1b483b1486a158c2a9f6a9b465af11707d7a8df19bb11a3b68a67e47786eedfc",
+    "examples/minimal/sources/manifest.json": "d58097c25a4482fec166354408a18590e9f135cbb04329533c37e3117c0c5a6e",
+    "examples/payments/CUSTOM_RULES.md": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+    "examples/payments/sources_manifest.json": "a3b474001195e91cd9cc476bd195705e37447abdd9a4510d5c900e21fd22741f",
+    "benchmarks/sources_manifest.json": "fd2c427d6af1516d3d2b71c51b6e4ef2c93e046927228bcf6154f76bb1dd8a09"
+  },
+  "compiler": "bend 2.0.40",
+  "verification_scope": "Built-in Bend checking/evaluation; no kernel-verification claim. JSON and synthetic labelling oracle are outside the proof.",
+  "limitations": [
+    "Synthetic templates are not a representative sample of actual QDROs.",
+    "Development conformance suite; no held-out customer or empirical accuracy claim.",
+    "Valid monetary examples use small amounts up to 100000 cents; runtime behaviour across the full supported literal range is not benchmarked.",
+    "Official examples have partial source conclusions and are excluded from synthetic decision accuracy."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "rule_set_version": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+  "legal_source": {
+    "file": "../minimal/sources/usc29-1056.html",
+    "url": "https://uscode.house.gov/us/usc/119-118/t29/s1056/",
+    "publisher_version": "OLRC text through Public Law 119-120 (2026-10-07)",
+    "retrieved_at_utc": "2026-11-30T19:53:56.605461+00:00",
+    "sha256": "0fefa166d6973058794a8d15618327c6f25a8b28a2069f24048a536a7e4fd725"
+  },
+  "profile_source": {
+    "file": "../../human/INPUT-OUTPUT.md",
+    "sha256": "597b5277fc2ca786eb037c457d687494476caa779ad36806bc06efd940a56f4e",
+    "status": "User-supplied fictional Acme terms; not an actual employer document"
+  },
+  "coverage_delta": "Adds conditional actual-payment implementation under 1056(d)(3)(A), with complete/unique eight-state tables and before/from-start period semantics. The original three-check demo and its rule semantics remain unchanged."
+}

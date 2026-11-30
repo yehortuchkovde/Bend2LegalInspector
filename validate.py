@@ -108,9 +108,10 @@ def encode(document):
     return expression, issues
 
 
-def execute(expression):
+def execute(expression, payment=False):
     # Only validated numeric/Boolean literals enter generated code. No user text is executable.
-    source = 'import Base\nimport ../../main.bend as A\ndef main() -> A.Report:\n  ' + expression + '\n'
+    result_type = 'PaymentReport' if payment else 'Report'
+    source = f'import Base\nimport ../../main.bend as A\ndef main() -> A.{result_type}:\n  ' + expression + '\n'
     with tempfile.TemporaryDirectory(prefix='minimal_', dir=ROOT / '.tools') as temp:
         path = Path(temp) / 'input.bend'
         path.write_text(source)
@@ -119,12 +120,15 @@ def execute(expression):
     if result.returncode:
         raise RuntimeError((result.stdout + result.stderr).strip())
     tokens = re.findall(r'\b(RulePass|RuleFail|RuleUnknown|PassSelected|Failed|Review)\{\}', result.stdout)
-    if len(tokens) != 4 or any(t not in CHECK_NAMES for t in tokens[:3]) or tokens[3] not in VERDICT_NAMES:
+    keys = ('R1', 'A_PRIOR', 'A_NEW', 'A_TOTAL', 'STATES') if payment else ('R1', 'R2', 'R3')
+    if len(tokens) != len(keys) + 1 or any(t not in CHECK_NAMES for t in tokens[:-1]) or tokens[-1] not in VERDICT_NAMES:
         raise RuntimeError('unrecognised Bend result: ' + result.stdout.strip())
-    return dict(zip(('R1', 'R2', 'R3'), (CHECK_NAMES[t] for t in tokens[:3]))), VERDICT_NAMES[tokens[3]], digest(source.encode())
+    return dict(zip(keys, (CHECK_NAMES[t] for t in tokens[:-1]))), VERDICT_NAMES[tokens[-1]], digest(source.encode())
 
 
 def evaluate(document, raw):
+    if isinstance(document, dict) and document.get('profile_id') == 'ACME_SHARED_V1':
+        return evaluate_payments(document, raw)
     expression, issues = encode(document)
     try:
         vector, verdict, encoding_hash = execute(expression)
@@ -172,6 +176,147 @@ def evaluate(document, raw):
         'verification_scope': 'Bend built-in checking/evaluation; make prove and make test use --check-only. No kernel-verification claim. JSON adapter is outside the formal proof.',
         'encoded_expression': expression,
     }
+
+
+# The Acme profile is fictional and separate from the selected Marsh fragments.
+PAYMENT_RULE_SET = 'ACME_FIXED_PAYMENT_2026_11_30_V1'
+PAYMENT_KEYS = ('R1', 'A_PRIOR', 'A_NEW', 'A_TOTAL', 'STATES')
+PAYMENT_SOURCES = {key: {'citation': '29 USC §1056(d)(3)(A), conditional fixed Acme implementation (partial)',
+                         'url': 'https://uscode.house.gov/us/usc/119-118/t29/s1056/'} for key in PAYMENT_KEYS}
+PAYMENT_SOURCES['R1'] = SOURCES['R1']
+PAYMENT_SOURCES['A_TOTAL'] = {
+    'citation': 'ACME_SHARED_V1 fictional whole-stream allocation/member-residual term',
+    'url': 'examples/payments/CUSTOM_RULES.md',
+    'legal_context': '29 USC §1056(d)(3)(A), conditional fixed-profile implementation; not a separate federal qualification test',
+}
+PAYMENT_SOURCES['STATES'] = {'citation': 'STATE_PAYMENTS_V1 completeness/uniqueness guard; not a legal prohibition',
+                              'url': 'examples/payments/CUSTOM_RULES.md'}
+LIFE_FIELDS = ('member_alive', 'prior_alive', 'new_alive')
+MONEY_FIELDS = ('member_cents', 'prior_cents', 'new_cents')
+PAYMENT_TABLES = ('before_start_payments', 'from_start_payments')
+
+
+def encode_payments(document):
+    issues = []
+
+    def obj(value, keys, path):
+        if not isinstance(value, dict):
+            issues.append(path + ' must be an object')
+            return {}
+        if set(value) != set(keys):
+            issues.append(path + ': missing or unsupported fields')
+        return value
+
+    obj(document, ('profile_id', 'facts', 'proposal'), 'input')
+    facts = obj(document.get('facts'), ('monthly_pension_cents', 'prior_award_cents'), 'facts')
+    proposal = obj(document.get('proposal'), ('new_monthly_award_cents', 'new_start_period', *PAYMENT_TABLES), 'proposal')
+
+    def nat(value, path, positive=False):
+        if type(value) is not int or not (int(positive) <= value <= 4294967295):
+            issues.append(path + ': unknown/unsupported nonnegative integer' + (' (must be positive)' if positive else ''))
+            return None
+        return f'{value}n'
+
+    numbers = [nat(facts.get(key), 'facts.' + key) for key in ('monthly_pension_cents', 'prior_award_cents')]
+    numbers += [nat(proposal.get('new_monthly_award_cents'), 'proposal.new_monthly_award_cents'),
+                nat(proposal.get('new_start_period'), 'proposal.new_start_period', positive=True)]
+    tables = []
+    for key in PAYMENT_TABLES:
+        table = proposal.get(key)
+        if not isinstance(table, list):
+            issues.append('proposal.' + key + ': required payment table missing/unsupported')
+            tables.append(None)
+            continue
+        rows = []
+        for index, value in enumerate(table):
+            path = f'proposal.{key}[{index}]'
+            row = obj(value, (*LIFE_FIELDS, *MONEY_FIELDS), path)
+            bits = [row.get(k) for k in LIFE_FIELDS]
+            amounts = [nat(row.get(k), path + '.' + k) for k in MONEY_FIELDS]
+            if any(type(bit) is not bool for bit in bits):
+                issues.append(path + ': unknown/unsupported life-state flags')
+                continue
+            if any(amount is None for amount in amounts):
+                continue
+            state = 'A.Lives' + ''.join('1' if bit else '0' for bit in bits) + '{}'
+            rows.append('A.StatePayment{' + ', '.join([state, *amounts]) + '}')
+        tables.append('[' + ', '.join(rows) + ']')
+    # Missing evidence is represented by None, never by made-up zero amounts.
+    if issues:
+        return 'A.validate_payments(True{}, None{})', issues
+    return 'A.validate_payments(True{}, Some{A.PaymentInput{' + ', '.join(numbers + tables) + '}})', issues
+
+
+def evaluate_payments(document, raw):
+    expression, issues = encode_payments(document)
+    try:
+        vector, verdict, encoding_hash = execute(expression, payment=True)
+    except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
+        vector = dict.fromkeys(PAYMENT_KEYS, 'NEEDS_REVIEW')
+        verdict, encoding_hash = 'NEEDS_REVIEW', None
+        issues.append('Bend execution unavailable: ' + str(error))
+    facts, proposal = document.get('facts', {}), document.get('proposal', {})
+    failures = []
+    if not issues:
+        if vector['STATES'] == 'NEEDS_REVIEW':
+            from itertools import product
+            expected_states = set(product((True, False), repeat=3))
+            for table_name in PAYMENT_TABLES:
+                rows = proposal[table_name]
+                states = [tuple(row[k] for k in LIFE_FIELDS) for row in rows]
+                missing = sorted(expected_states - set(states))
+                duplicates = sorted({state for state in states if states.count(state) > 1})
+                if missing or duplicates:
+                    issues.append(f'{table_name}: missing states {missing}; duplicate states {duplicates}')
+        for rule, status in vector.items():
+            if status != 'FAIL':
+                continue
+            witness = None
+            if rule == 'R1':
+                total = facts['prior_award_cents'] + proposal['new_monthly_award_cents']
+                witness = {'prior_award_cents': facts['prior_award_cents'], 'new_monthly_award_cents': proposal['new_monthly_award_cents'],
+                           'monthly_pension_cents': facts['monthly_pension_cents'], 'combined_award_cents': total,
+                           'excess_cents': total - facts['monthly_pension_cents']}
+            else:
+                # Render a concrete witness after Bend has determined the failed rule.
+                for table_name in PAYMENT_TABLES:
+                    for row in proposal[table_name]:
+                        m, p, n = (row[k] for k in LIFE_FIELDS)
+                        if rule == 'A_PRIOR':
+                            actual = row['prior_cents']
+                            expected = facts['prior_award_cents'] if m and p else 0
+                        elif rule == 'A_NEW':
+                            actual = row['new_cents']
+                            expected = proposal['new_monthly_award_cents'] if table_name == 'from_start_payments' and m and n else 0
+                        else:
+                            actual = sum(row[k] for k in MONEY_FIELDS)
+                            expected = facts['monthly_pension_cents'] if m else 0
+                        if actual != expected:
+                            witness = {'table': table_name, 'life_state': {k: row[k] for k in LIFE_FIELDS},
+                                       'actual_cents': actual, 'expected_cents': expected,
+                                       'first_period_index': 0 if table_name == 'before_start_payments' else proposal['new_start_period']}
+                            break
+                    if witness is not None:
+                        break
+            failures.append({'rule': rule, **PAYMENT_SOURCES[rule], 'witness': witness})
+    source = json.loads((EXAMPLES / 'sources/manifest.json').read_text())['sources'][0]
+    return {'verdict': verdict, 'vector': vector,
+            'legal_fragment_failures': [failure for failure in failures if failure['rule'] != 'A_TOTAL'],
+            'plan_profile_failures': [failure for failure in failures if failure['rule'] == 'A_TOTAL'],
+            'commencement_procedure_failures': [], 'review_reasons': issues,
+            'checked_constraints': [{'rule': key, 'result': vector[key], **PAYMENT_SOURCES[key]} for key in PAYMENT_KEYS],
+            'versions': {'rule_set': PAYMENT_RULE_SET, 'profile': 'ACME_SHARED_V1', 'input_schema': 'STATE_PAYMENTS_V1',
+                         'input_sha256': digest(raw), 'implementation_sha256': digest((ROOT / 'main.bend').read_bytes()),
+                         'laws_sha256': digest((ROOT / 'LAWS.bend').read_bytes()), 'adapter_sha256': digest(Path(__file__).read_bytes()),
+                         'rules_sha256': digest((ROOT / 'examples/payments/CUSTOM_RULES.md').read_bytes()), 'encoded_bend_sha256': encoding_hash},
+            'source_versions': [source],
+            'external_assumptions': ['Fictional Acme member-life pension; unchanged prior award; new draft conditionally treated as qualified.',
+                                     'Qualification and other commencement eligibility are supplied assumptions, not checked permissions.',
+                                     'Exact fixed cents on one unchanged monthly basis; supplied records/profile/calendar are accurate.',
+                                     'Period indices refer to an externally fixed monthly calendar; positive new_start_period.'],
+            'exclusions': ['Actual qualification, Marsh procedures, survivor annuities, COLA, actuarial valuation, dates, court filing and payment authorisation.'],
+            'verification_scope': 'Bend built-in checking/evaluation; no kernel-verification claim. JSON and witness rendering are outside the formal proof.',
+            'encoded_expression': expression}
 
 
 def test_fixtures():

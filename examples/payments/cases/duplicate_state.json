@@ -1,0 +1,151 @@
+{
+  "profile_id": "ACME_SHARED_V1",
+  "facts": {
+    "monthly_pension_cents": 100000,
+    "prior_award_cents": 30000
+  },
+  "proposal": {
+    "new_monthly_award_cents": 50000,
+    "new_start_period": 3,
+    "before_start_payments": [
+      {
+        "member_alive": true,
+        "prior_alive": true,
+        "new_alive": true,
+        "member_cents": 70000,
+        "prior_cents": 30000,
+        "new_cents": 0
+      },
+      {
+        "member_alive": true,
+        "prior_alive": true,
+        "new_alive": false,
+        "member_cents": 70000,
+        "prior_cents": 30000,
+        "new_cents": 0
+      },
+      {
+        "member_alive": true,
+        "prior_alive": false,
+        "new_alive": true,
+        "member_cents": 100000,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": true,
+        "prior_alive": false,
+        "new_alive": false,
+        "member_cents": 100000,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": false,
+        "prior_alive": true,
+        "new_alive": true,
+        "member_cents": 0,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": false,
+        "prior_alive": true,
+        "new_alive": false,
+        "member_cents": 0,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": false,
+        "prior_alive": false,
+        "new_alive": true,
+        "member_cents": 0,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": false,
+        "prior_alive": false,
+        "new_alive": false,
+        "member_cents": 0,
+        "prior_cents": 0,
+        "new_cents": 0
+      }
+    ],
+    "from_start_payments": [
+      {
+        "member_alive": true,
+        "prior_alive": true,
+        "new_alive": true,
+        "member_cents": 20000,
+        "prior_cents": 30000,
+        "new_cents": 50000
+      },
+      {
+        "member_alive": true,
+        "prior_alive": true,
+        "new_alive": false,
+        "member_cents": 70000,
+        "prior_cents": 30000,
+        "new_cents": 0
+      },
+      {
+        "member_alive": true,
+        "prior_alive": false,
+        "new_alive": true,
+        "member_cents": 50000,
+        "prior_cents": 0,
+        "new_cents": 50000
+      },
+      {
+        "member_alive": true,
+        "prior_alive": false,
+        "new_alive": false,
+        "member_cents": 100000,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": false,
+        "prior_alive": true,
+        "new_alive": true,
+        "member_cents": 0,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": false,
+        "prior_alive": true,
+        "new_alive": false,
+        "member_cents": 0,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": false,
+        "prior_alive": false,
+        "new_alive": true,
+        "member_cents": 0,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": false,
+        "prior_alive": false,
+        "new_alive": false,
+        "member_cents": 0,
+        "prior_cents": 0,
+        "new_cents": 0
+      },
+      {
+        "member_alive": true,
+        "prior_alive": true,
+        "new_alive": true,
+        "member_cents": 20000,
+        "prior_cents": 30000,
+        "new_cents": 50000
+      }
+    ]
+  }
+}

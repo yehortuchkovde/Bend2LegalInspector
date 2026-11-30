@@ -1,0 +1,367 @@
+{
+  "rule_set_version": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+  "verification_scope": "Bend 2.0.40 --check-only; no kernel-verification claim",
+  "source_manifest": "sources_manifest.json",
+  "results": {
+    "baseline": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "PASS_SELECTED",
+      "legal_fragment_failures": [],
+      "plan_profile_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "f2fcc7b502191b93a215b9f1866bff32803f95615a44eae904c073d74774aecd",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "2e9eb605f778d9302d1a2fe5fe9f052c96f98a12e41b93a0b4362c9e71d2a400"
+      }
+    },
+    "prior_diverted_correct_total": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "FAIL",
+        "A_NEW": "PASS",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [
+        {
+          "rule": "A_PRIOR",
+          "citation": "29 USC \u00a71056(d)(3)(A), conditional fixed Acme implementation (partial)",
+          "url": "https://uscode.house.gov/us/usc/119-118/t29/s1056/",
+          "witness": {
+            "table": "from_start_payments",
+            "life_state": {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": true
+            },
+            "actual_cents": 0,
+            "expected_cents": 30000,
+            "first_period_index": 3
+          }
+        }
+      ],
+      "plan_profile_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "612ef6ebd49e73ac5accc97b2d502c1f16026d82ca1b328fc792510e3851cb50",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "b462560968d13a63b51d1c919fbb8d39a915545e8e2a5632e0aeef9c0387e937"
+      }
+    },
+    "new_underpaid_correct_total": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "FAIL",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [
+        {
+          "rule": "A_NEW",
+          "citation": "29 USC \u00a71056(d)(3)(A), conditional fixed Acme implementation (partial)",
+          "url": "https://uscode.house.gov/us/usc/119-118/t29/s1056/",
+          "witness": {
+            "table": "from_start_payments",
+            "life_state": {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": true
+            },
+            "actual_cents": 49999,
+            "expected_cents": 50000,
+            "first_period_index": 3
+          }
+        }
+      ],
+      "plan_profile_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "1610edbff9aae60a4359c7f6ae8449e1f34dcedaee98be2738830aea4c986f10",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "0d5c423dd9d4f8e5d434a5a7241d33b132cd120653cbfa4a736b9a86c2c34e4c"
+      }
+    },
+    "total_excess": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "FAIL",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [],
+      "plan_profile_failures": [
+        {
+          "rule": "A_TOTAL",
+          "citation": "ACME_SHARED_V1 fictional whole-stream allocation/member-residual term",
+          "url": "examples/payments/CUSTOM_RULES.md",
+          "legal_context": "29 USC \u00a71056(d)(3)(A), conditional fixed-profile implementation; not a separate federal qualification test",
+          "witness": {
+            "table": "from_start_payments",
+            "life_state": {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": true
+            },
+            "actual_cents": 100001,
+            "expected_cents": 100000,
+            "first_period_index": 3
+          }
+        }
+      ],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "12b0405fcca1e1023737211d08f2ba030712f3816d125c9e035f75ed7687e541",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "ef3b79d1e13cda62ade8cf3573e26d055d0acb73af47879361204c733a3b2965"
+      }
+    },
+    "new_paid_before_start": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "FAIL",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [
+        {
+          "rule": "A_NEW",
+          "citation": "29 USC \u00a71056(d)(3)(A), conditional fixed Acme implementation (partial)",
+          "url": "https://uscode.house.gov/us/usc/119-118/t29/s1056/",
+          "witness": {
+            "table": "before_start_payments",
+            "life_state": {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": true
+            },
+            "actual_cents": 1,
+            "expected_cents": 0,
+            "first_period_index": 0
+          }
+        }
+      ],
+      "plan_profile_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "d46cf3771fa950af3a30c327b82b028034959e74ec0e531e38ef15808b39d06f",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "f0e9bb777375aa1e96429c7c831c94e03f98ef0ab359de61b439da5bae8ce3a7"
+      }
+    },
+    "recipient_dead_still_paid": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "FAIL",
+        "A_TOTAL": "PASS",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [
+        {
+          "rule": "A_NEW",
+          "citation": "29 USC \u00a71056(d)(3)(A), conditional fixed Acme implementation (partial)",
+          "url": "https://uscode.house.gov/us/usc/119-118/t29/s1056/",
+          "witness": {
+            "table": "from_start_payments",
+            "life_state": {
+              "member_alive": true,
+              "prior_alive": true,
+              "new_alive": false
+            },
+            "actual_cents": 1,
+            "expected_cents": 0,
+            "first_period_index": 3
+          }
+        }
+      ],
+      "plan_profile_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "9cf381e660ed3091b52cca9700aab6ddef8fbbedef353046298b897ff7505fda",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "619a538e56a384305a35d96436da4b8057f246b7838b33f9ea3ab5b24f5321a1"
+      }
+    },
+    "member_dead_still_paid": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "FAIL",
+        "STATES": "PASS"
+      },
+      "verdict": "FAIL",
+      "legal_fragment_failures": [],
+      "plan_profile_failures": [
+        {
+          "rule": "A_TOTAL",
+          "citation": "ACME_SHARED_V1 fictional whole-stream allocation/member-residual term",
+          "url": "examples/payments/CUSTOM_RULES.md",
+          "legal_context": "29 USC \u00a71056(d)(3)(A), conditional fixed-profile implementation; not a separate federal qualification test",
+          "witness": {
+            "table": "from_start_payments",
+            "life_state": {
+              "member_alive": false,
+              "prior_alive": true,
+              "new_alive": true
+            },
+            "actual_cents": 1,
+            "expected_cents": 0,
+            "first_period_index": 3
+          }
+        }
+      ],
+      "commencement_procedure_failures": [],
+      "review_reasons": [],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "f290535a32ccb90a7ce5febae813521435ec2c4101daad7a7ea3ac473c169bb7",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "25c53c4b59459806e8fb518edb043250cc6c9060aee13ce6e433a705d6cef487"
+      }
+    },
+    "missing_state": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "PASS",
+        "STATES": "NEEDS_REVIEW"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "plan_profile_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [
+        "from_start_payments: missing states [(False, False, False)]; duplicate states []"
+      ],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "c6461dae7f1ed36b906b7e1d06a0a3953f6613a87522e82e89b94d92c08ab79a",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "99d9484d03747be298986024d958b38cc500021dcd182c79e3ba3c0f4a328925"
+      }
+    },
+    "duplicate_state": {
+      "vector": {
+        "R1": "PASS",
+        "A_PRIOR": "PASS",
+        "A_NEW": "PASS",
+        "A_TOTAL": "PASS",
+        "STATES": "NEEDS_REVIEW"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "plan_profile_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [
+        "from_start_payments: missing states []; duplicate states [(True, True, True)]"
+      ],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "87bf60e09f9234c5c5a421da9d127d35fff4018ec0536f64df3fa06d5a27a6d7",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "4531390f3555bf252dd9c76f453e1384c707ab0ce5360fe75cdef6b0f6379fad"
+      }
+    },
+    "unknown_payment": {
+      "vector": {
+        "R1": "NEEDS_REVIEW",
+        "A_PRIOR": "NEEDS_REVIEW",
+        "A_NEW": "NEEDS_REVIEW",
+        "A_TOTAL": "NEEDS_REVIEW",
+        "STATES": "NEEDS_REVIEW"
+      },
+      "verdict": "NEEDS_REVIEW",
+      "legal_fragment_failures": [],
+      "plan_profile_failures": [],
+      "commencement_procedure_failures": [],
+      "review_reasons": [
+        "proposal.from_start_payments[0].member_cents: unknown/unsupported nonnegative integer"
+      ],
+      "versions": {
+        "rule_set": "ACME_FIXED_PAYMENT_2026_11_30_V1",
+        "profile": "ACME_SHARED_V1",
+        "input_schema": "STATE_PAYMENTS_V1",
+        "input_sha256": "56f1303e9c91c5c4640e7f7555fa7b10a61387f5fef1b017bd6fbdff2f1eec39",
+        "implementation_sha256": "bd5eec3c630998129268d3566b25ac3c64bdb64abf662e29c99d1320c5be2fe3",
+        "laws_sha256": "f9b17c34372d1bc5c92f3aae415605fff1ff49a2e018eec8a0177ffb3c402b43",
+        "adapter_sha256": "bad73bd103f1a17139c0dd69de282a08429dda656302c46ee3f5bb8ef7d05207",
+        "rules_sha256": "f9a744cd5121115c4e8ef2af110bed48650d323cd226ffd5b4d13ccb5a1d15e1",
+        "encoded_bend_sha256": "62adbc8b05ba6f40568a73f6ff8ace9a326de18b48e9992180f8756952ebb56f"
+      }
+    }
+  }
+}
