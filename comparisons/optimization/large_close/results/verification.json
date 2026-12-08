@@ -1,0 +1,37 @@
+{
+  "case_id": "OPS_LARGE_CLOSE_V1",
+  "rule_set_version": "LARGE_CLOSE_POLICY_V1",
+  "verdict": "PASS_SELECTED",
+  "optimality": "VERIFIED_OPTIMAL",
+  "checks": {
+    "W1_LABOR_QUOTA": true,
+    "L1_SELECTED_INTAKE": true,
+    "S1_COMPLETENESS": true,
+    "R1_D1_T1_TEAM_TIMELINE": true,
+    "P1_DEPENDENCIES": true,
+    "B1_BUDGET": true,
+    "F1_FUNDED": true
+  },
+  "cost_cents": 15815,
+  "work_slots": 90,
+  "fees_cents": 40000,
+  "lower_bound_cents": 15815,
+  "margin_cents": 24185,
+  "failed_constraints": [],
+  "witnesses": [],
+  "scope": "Bend built-in --check-only; generic universal resource lower-bound proof plus fixed-data certificate and submitted-candidate checks. No kernel-verification claim.",
+  "assumptions": "Synthetic business data; fixed-record truth, faithful legal translation, other qualification and equal mode quality are external. No payment/filing authority.",
+  "input_sha256": "3af4cefd424e9fdbe82dca0d31e0b8d306ac5c432ee73f802987c386bc07903d",
+  "case_sha256": "01797606d4dadbd520f1d73d3b339159448e3d8cdb775491f9c2abf8f3f56468",
+  "implementation_sha256": {
+    "main.bend": "1fa5fe8069c73c4254d47d5d0cbe5fd39dc2c267693ae190f43111df9b288005",
+    "scheduling/main.bend": "1e4d7bf0678d782e83535c2ff6feb08e71cc51ec256eaf8f96e6393ed9a1cd0e",
+    "scheduling/LAWS.bend": "87987b4e4d0c10246429437fccf71d3441932aaa859a6d8d70edd78a7283deab",
+    "scheduling/arithmetic.bend": "2592c2380054b36d17ff30889289a36ce00a973b9ecc40cd7408e6c50aeefbf9",
+    "scheduling/adapter.py": "ba79ddef0f4f4de309f07b5d8427c7e38d05529c8c484022c194ecaf115bef61",
+    "comparisons/optimization/large_close/verify.py": "4342e183485ed418ab236f364755217a62014fa507b8b3d23985dcec6a4389e7",
+    "comparisons/optimization/large_close/oracle.py": "ce28aa8d7bbb4fe65d5ea348aa95c57b2cf3499c1735869b285726226dd54347",
+    "comparisons/optimization/large_close/LAWS.bend": "626c91fd56bbb2232679388c713789d7ac8cef25097839f1584839d5d8c48bd3",
+    "comparisons/optimization/large_close/case.bend": "da58310b70cd6961eea4b6d05558c4f73d6405eb6938f69a9da74bb454117d07"
+  }
+}

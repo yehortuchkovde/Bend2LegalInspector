@@ -1,0 +1,45 @@
+{
+  "case_id": "OPS_REORDERED_CLOSE_COMPARISON_V1",
+  "verification_date_utc": "2026-12-08T11:46:06.932693+00:00",
+  "scope": "Existing Bend optimizer/checks; standalone case statements checked by built-in checker. No kernel-verification claim. Not registered in catalogue or root proof entry point.",
+  "independent_oracle": "Python arithmetic over six permutations and eight mode assignments; expected reports computed without Bend output. Common intake readiness follows the fixed supplied facts.",
+  "schedule_count": 48,
+  "full_report_matches": 48,
+  "feasible_count": 1,
+  "answer": {
+    "order": [
+      "C",
+      "A",
+      "B"
+    ],
+    "modes": {
+      "A": "STANDARD",
+      "B": "EXPEDITED",
+      "C": "EXPEDITED"
+    }
+  },
+  "assessment": {
+    "checks": {
+      "COMMON": true,
+      "B1_BUDGET": true,
+      "T1_DEADLINES": true,
+      "F1_FUNDED": true
+    },
+    "admitted": true,
+    "cost_cents": 107435,
+    "fees_cents": 270000,
+    "guarded_margin_cents": 162565,
+    "finish_slots": {
+      "C": 1,
+      "A": 3,
+      "B": 4
+    }
+  },
+  "sha256": {
+    "comparisons/optimization/results/reordered_close/case.json": "b734e27553c977afd72ee92f5e86178ce6648c759751c22ea5f7eccb732ee241",
+    "comparisons/optimization/results/reordered_close/answer.json": "74330e78207728977ecc40f2138312bf966c90f07cc5c1d052d5471e4dff5822",
+    "comparisons/optimization/results/reordered_close/verification.bend": "a6af283afd8531df4313233721222a2dd44e9be901a033b5921132ad21da58f0",
+    "main.bend": "1fa5fe8069c73c4254d47d5d0cbe5fd39dc2c267693ae190f43111df9b288005",
+    "optimize.py": "7196dd450310caf1719106a04a4188433437b66b6f85b63207f84c2ffcbbff41"
+  }
+}

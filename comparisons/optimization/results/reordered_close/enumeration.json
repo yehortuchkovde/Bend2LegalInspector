@@ -1,0 +1,2306 @@
+[
+  {
+    "plan": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "A": 2,
+        "B": 4,
+        "C": 6
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "A": 2,
+        "B": 4,
+        "C": 6
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "A": 2,
+        "B": 4,
+        "C": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "A": 2,
+        "B": 4,
+        "C": 5
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "A": 2,
+        "B": 3,
+        "C": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "A": 2,
+        "B": 3,
+        "C": 5
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "A": 2,
+        "B": 3,
+        "C": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "A": 2,
+        "B": 3,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "A": 1,
+        "B": 3,
+        "C": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "A": 1,
+        "B": 3,
+        "C": 5
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "A": 1,
+        "B": 3,
+        "C": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "A": 1,
+        "B": 3,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "A": 1,
+        "B": 2,
+        "C": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "A": 1,
+        "B": 2,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "A": 1,
+        "B": 2,
+        "C": 3
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "A": 1,
+        "B": 2,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "A": 2,
+        "C": 4,
+        "B": 6
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "A": 2,
+        "B": 6,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "A": 2,
+        "C": 3,
+        "B": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "A": 2,
+        "B": 5,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "A": 2,
+        "C": 4,
+        "B": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "A": 2,
+        "B": 5,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "A": 2,
+        "C": 3,
+        "B": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "A": 2,
+        "B": 4,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "A": 1,
+        "C": 3,
+        "B": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "A": 1,
+        "B": 5,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "A": 1,
+        "C": 2,
+        "B": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "A": 1,
+        "B": 4,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "A": 1,
+        "C": 3,
+        "B": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "A": 1,
+        "B": 4,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "A": 1,
+        "C": 2,
+        "B": 3
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "A": 1,
+        "B": 3,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "B": 2,
+        "A": 4,
+        "C": 6
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "A": 4,
+        "B": 2,
+        "C": 6
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "B": 2,
+        "A": 4,
+        "C": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "A": 4,
+        "B": 2,
+        "C": 5
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "B": 1,
+        "A": 3,
+        "C": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "A": 3,
+        "B": 1,
+        "C": 5
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "B": 1,
+        "A": 3,
+        "C": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "A": 3,
+        "B": 1,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "B": 2,
+        "A": 3,
+        "C": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "A": 3,
+        "B": 2,
+        "C": 5
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "B": 2,
+        "A": 3,
+        "C": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "A": 3,
+        "B": 2,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "B": 1,
+        "A": 2,
+        "C": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "A": 2,
+        "B": 1,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "B": 1,
+        "A": 2,
+        "C": 3
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "A": 2,
+        "B": 1,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "B": 2,
+        "C": 4,
+        "A": 6
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "A": 6,
+        "B": 2,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "B": 2,
+        "C": 3,
+        "A": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "A": 5,
+        "B": 2,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "B": 1,
+        "C": 3,
+        "A": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "A": 5,
+        "B": 1,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "B": 1,
+        "C": 2,
+        "A": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "A": 4,
+        "B": 1,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "B": 2,
+        "C": 4,
+        "A": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "A": 5,
+        "B": 2,
+        "C": 4
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "B": 2,
+        "C": 3,
+        "A": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "A": 4,
+        "B": 2,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "B": 1,
+        "C": 3,
+        "A": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "A": 4,
+        "B": 1,
+        "C": 3
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "B": 1,
+        "C": 2,
+        "A": 3
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "A": 3,
+        "B": 1,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "C": 2,
+        "A": 4,
+        "B": 6
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "A": 4,
+        "B": 6,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "C": 1,
+        "A": 3,
+        "B": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "A": 3,
+        "B": 5,
+        "C": 1
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "C": 2,
+        "A": 4,
+        "B": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "A": 4,
+        "B": 5,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": true,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "C": 1,
+        "A": 3,
+        "B": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": true,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "A": 3,
+        "B": 4,
+        "C": 1
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "C": 2,
+        "A": 3,
+        "B": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "A": 3,
+        "B": 5,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "C": 1,
+        "A": 2,
+        "B": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "A": 2,
+        "B": 4,
+        "C": 1
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "C": 2,
+        "A": 3,
+        "B": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "A": 3,
+        "B": 4,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "C": 1,
+        "A": 2,
+        "B": 3
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "A": 2,
+        "B": 3,
+        "C": 1
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "C": 2,
+        "B": 4,
+        "A": 6
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 68000,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 202000,
+      "finish_slots": {
+        "A": 6,
+        "B": 4,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "C": 1,
+        "B": 3,
+        "A": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 94860,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 175140,
+      "finish_slots": {
+        "A": 5,
+        "B": 3,
+        "C": 1
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "C": 2,
+        "B": 3,
+        "A": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 80575,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 189425,
+      "finish_slots": {
+        "A": 5,
+        "B": 3,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "modes": {
+        "A": "STANDARD",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "C": 1,
+        "B": 2,
+        "A": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 107435,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 162565,
+      "finish_slots": {
+        "A": 4,
+        "B": 2,
+        "C": 1
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "C": 2,
+        "B": 4,
+        "A": 5
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 85225,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 184775,
+      "finish_slots": {
+        "A": 5,
+        "B": 4,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "STANDARD",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "C": 1,
+        "B": 3,
+        "A": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 112085,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 157915,
+      "finish_slots": {
+        "A": 4,
+        "B": 3,
+        "C": 1
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "STANDARD"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "C": 2,
+        "B": 3,
+        "A": 4
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": true,
+        "T1_DEADLINES": false,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 97800,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 172200,
+      "finish_slots": {
+        "A": 4,
+        "B": 3,
+        "C": 2
+      }
+    }
+  },
+  {
+    "plan": {
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "modes": {
+        "A": "EXPEDITED",
+        "B": "EXPEDITED",
+        "C": "EXPEDITED"
+      }
+    },
+    "independent_expected": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "C": 1,
+        "B": 2,
+        "A": 3
+      }
+    },
+    "bend_observed": {
+      "checks": {
+        "COMMON": true,
+        "B1_BUDGET": false,
+        "T1_DEADLINES": true,
+        "F1_FUNDED": true
+      },
+      "admitted": false,
+      "cost_cents": 124660,
+      "fees_cents": 270000,
+      "guarded_margin_cents": 145340,
+      "finish_slots": {
+        "A": 3,
+        "B": 2,
+        "C": 1
+      }
+    }
+  }
+]

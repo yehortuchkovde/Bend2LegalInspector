@@ -1,0 +1,680 @@
+{
+  "case_id": "OPS_LARGE_CLOSE_V1",
+  "rule_set_version": "LARGE_CLOSE_POLICY_V1",
+  "synthetic": true,
+  "calendar": {
+    "timezone": "UTC",
+    "window_start": "2026-12-01T08:00:00Z",
+    "slot_minutes": 15
+  },
+  "team_ids": [
+    "T1",
+    "T2"
+  ],
+  "horizon_slots": 59,
+  "work_quota_slots": 90,
+  "budget_cents": 16815,
+  "first_setup_slots": 1,
+  "setup_matrix_slots": [
+    [
+      2,
+      1,
+      4,
+      2
+    ],
+    [
+      2,
+      3,
+      1,
+      2
+    ],
+    [
+      2,
+      3,
+      4,
+      1
+    ],
+    [
+      1,
+      3,
+      4,
+      2
+    ]
+  ],
+  "jobs": [
+    {
+      "job_id": "J01",
+      "family": 1,
+      "release_slot": 3,
+      "deadline_slot": 14,
+      "standard_duration_slots": 7,
+      "expedited_duration_slots": 4,
+      "standard_cost_cents": 855,
+      "expedited_cost_cents": 1129,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 100000,
+          "prior_award_cents": 30000,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 50000
+        }
+      }
+    },
+    {
+      "job_id": "J02",
+      "family": 1,
+      "release_slot": 34,
+      "deadline_slot": 43,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 2,
+      "standard_cost_cents": 510,
+      "expedited_cost_cents": 915,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 120000,
+          "prior_award_cents": 20000,
+          "appeal_window_expired": false,
+          "participant_written_waiver_received": true,
+          "recipient_written_waiver_received": true,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 60000
+        }
+      }
+    },
+    {
+      "job_id": "J03",
+      "family": 0,
+      "release_slot": 0,
+      "deadline_slot": 7,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 3,
+      "standard_cost_cents": 535,
+      "expedited_cost_cents": 863,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 80000,
+          "prior_award_cents": 0,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 40000
+        }
+      }
+    },
+    {
+      "job_id": "J04",
+      "family": 3,
+      "release_slot": 6,
+      "deadline_slot": 11,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 2,
+      "standard_cost_cents": 455,
+      "expedited_cost_cents": 823,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 100000,
+          "prior_award_cents": 30000,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 50000
+        }
+      }
+    },
+    {
+      "job_id": "J05",
+      "family": 3,
+      "release_slot": 37,
+      "deadline_slot": 44,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 2,
+      "standard_cost_cents": 660,
+      "expedited_cost_cents": 1047,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 120000,
+          "prior_award_cents": 20000,
+          "appeal_window_expired": false,
+          "participant_written_waiver_received": true,
+          "recipient_written_waiver_received": true,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 60000
+        }
+      }
+    },
+    {
+      "job_id": "J06",
+      "family": 2,
+      "release_slot": 41,
+      "deadline_slot": 48,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 2,
+      "standard_cost_cents": 570,
+      "expedited_cost_cents": 995,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 80000,
+          "prior_award_cents": 0,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 40000
+        }
+      }
+    },
+    {
+      "job_id": "J07",
+      "family": 0,
+      "release_slot": 27,
+      "deadline_slot": 32,
+      "standard_duration_slots": 7,
+      "expedited_duration_slots": 3,
+      "standard_cost_cents": 605,
+      "expedited_cost_cents": 991,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 100000,
+          "prior_award_cents": 30000,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 50000
+        }
+      }
+    },
+    {
+      "job_id": "J08",
+      "family": 0,
+      "release_slot": 8,
+      "deadline_slot": 17,
+      "standard_duration_slots": 8,
+      "expedited_duration_slots": 2,
+      "standard_cost_cents": 640,
+      "expedited_cost_cents": 1227,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 120000,
+          "prior_award_cents": 20000,
+          "appeal_window_expired": false,
+          "participant_written_waiver_received": true,
+          "recipient_written_waiver_received": true,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 60000
+        }
+      }
+    },
+    {
+      "job_id": "J09",
+      "family": 1,
+      "release_slot": 47,
+      "deadline_slot": 57,
+      "standard_duration_slots": 5,
+      "expedited_duration_slots": 4,
+      "standard_cost_cents": 410,
+      "expedited_cost_cents": 538,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 80000,
+          "prior_award_cents": 0,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 40000
+        }
+      }
+    },
+    {
+      "job_id": "J10",
+      "family": 1,
+      "release_slot": 12,
+      "deadline_slot": 23,
+      "standard_duration_slots": 7,
+      "expedited_duration_slots": 3,
+      "standard_cost_cents": 530,
+      "expedited_cost_cents": 937,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 100000,
+          "prior_award_cents": 30000,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 50000
+        }
+      }
+    },
+    {
+      "job_id": "J11",
+      "family": 3,
+      "release_slot": 22,
+      "deadline_slot": 29,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 3,
+      "standard_cost_cents": 570,
+      "expedited_cost_cents": 861,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 120000,
+          "prior_award_cents": 20000,
+          "appeal_window_expired": false,
+          "participant_written_waiver_received": true,
+          "recipient_written_waiver_received": true,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 60000
+        }
+      }
+    },
+    {
+      "job_id": "J12",
+      "family": 0,
+      "release_slot": 28,
+      "deadline_slot": 35,
+      "standard_duration_slots": 8,
+      "expedited_duration_slots": 4,
+      "standard_cost_cents": 870,
+      "expedited_cost_cents": 1258,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 80000,
+          "prior_award_cents": 0,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 40000
+        }
+      }
+    },
+    {
+      "job_id": "J13",
+      "family": 2,
+      "release_slot": 32,
+      "deadline_slot": 40,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 4,
+      "standard_cost_cents": 705,
+      "expedited_cost_cents": 889,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 100000,
+          "prior_award_cents": 30000,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 50000
+        }
+      }
+    },
+    {
+      "job_id": "J14",
+      "family": 2,
+      "release_slot": 0,
+      "deadline_slot": 9,
+      "standard_duration_slots": 7,
+      "expedited_duration_slots": 2,
+      "standard_cost_cents": 660,
+      "expedited_cost_cents": 1179,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 120000,
+          "prior_award_cents": 20000,
+          "appeal_window_expired": false,
+          "participant_written_waiver_received": true,
+          "recipient_written_waiver_received": true,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 60000
+        }
+      }
+    },
+    {
+      "job_id": "J15",
+      "family": 2,
+      "release_slot": 10,
+      "deadline_slot": 21,
+      "standard_duration_slots": 8,
+      "expedited_duration_slots": 4,
+      "standard_cost_cents": 715,
+      "expedited_cost_cents": 1138,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 80000,
+          "prior_award_cents": 0,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 40000
+        }
+      }
+    },
+    {
+      "job_id": "J16",
+      "family": 0,
+      "release_slot": 42,
+      "deadline_slot": 53,
+      "standard_duration_slots": 7,
+      "expedited_duration_slots": 2,
+      "standard_cost_cents": 730,
+      "expedited_cost_cents": 1262,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 100000,
+          "prior_award_cents": 30000,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 50000
+        }
+      }
+    },
+    {
+      "job_id": "J17",
+      "family": 3,
+      "release_slot": 47,
+      "deadline_slot": 53,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 4,
+      "standard_cost_cents": 485,
+      "expedited_cost_cents": 676,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 120000,
+          "prior_award_cents": 20000,
+          "appeal_window_expired": false,
+          "participant_written_waiver_received": true,
+          "recipient_written_waiver_received": true,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 60000
+        }
+      }
+    },
+    {
+      "job_id": "J18",
+      "family": 2,
+      "release_slot": 18,
+      "deadline_slot": 26,
+      "standard_duration_slots": 6,
+      "expedited_duration_slots": 2,
+      "standard_cost_cents": 400,
+      "expedited_cost_cents": 769,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 80000,
+          "prior_award_cents": 0,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 40000
+        }
+      }
+    },
+    {
+      "job_id": "J19",
+      "family": 3,
+      "release_slot": 18,
+      "deadline_slot": 28,
+      "standard_duration_slots": 5,
+      "expedited_duration_slots": 3,
+      "standard_cost_cents": 605,
+      "expedited_cost_cents": 811,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 100000,
+          "prior_award_cents": 30000,
+          "appeal_window_expired": true,
+          "participant_written_waiver_received": false,
+          "recipient_written_waiver_received": false,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 50000
+        }
+      }
+    },
+    {
+      "job_id": "J20",
+      "family": 1,
+      "release_slot": 30,
+      "deadline_slot": 37,
+      "standard_duration_slots": 8,
+      "expedited_duration_slots": 3,
+      "standard_cost_cents": 410,
+      "expedited_cost_cents": 880,
+      "fee_cents": 2000,
+      "common_proposal": {
+        "profile_id": "DEMO_MMC_STYLE_V1",
+        "facts": {
+          "monthly_pension_cents": 120000,
+          "prior_award_cents": 20000,
+          "appeal_window_expired": false,
+          "participant_written_waiver_received": true,
+          "recipient_written_waiver_received": true,
+          "election_paperwork_complete_and_received": true,
+          "active_appeal": false
+        },
+        "proposal": {
+          "new_monthly_award_cents": 60000
+        }
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "before": "J18",
+      "after": "J11"
+    },
+    {
+      "before": "J01",
+      "after": "J12"
+    },
+    {
+      "before": "J04",
+      "after": "J05"
+    },
+    {
+      "before": "J04",
+      "after": "J13"
+    },
+    {
+      "before": "J03",
+      "after": "J01"
+    },
+    {
+      "before": "J04",
+      "after": "J06"
+    },
+    {
+      "before": "J13",
+      "after": "J06"
+    },
+    {
+      "before": "J12",
+      "after": "J05"
+    },
+    {
+      "before": "J11",
+      "after": "J20"
+    },
+    {
+      "before": "J03",
+      "after": "J12"
+    },
+    {
+      "before": "J11",
+      "after": "J12"
+    },
+    {
+      "before": "J08",
+      "after": "J20"
+    },
+    {
+      "before": "J10",
+      "after": "J18"
+    },
+    {
+      "before": "J20",
+      "after": "J05"
+    },
+    {
+      "before": "J11",
+      "after": "J17"
+    },
+    {
+      "before": "J19",
+      "after": "J12"
+    },
+    {
+      "before": "J06",
+      "after": "J09"
+    },
+    {
+      "before": "J14",
+      "after": "J10"
+    },
+    {
+      "before": "J01",
+      "after": "J17"
+    },
+    {
+      "before": "J11",
+      "after": "J05"
+    },
+    {
+      "before": "J04",
+      "after": "J12"
+    },
+    {
+      "before": "J19",
+      "after": "J02"
+    },
+    {
+      "before": "J01",
+      "after": "J18"
+    },
+    {
+      "before": "J07",
+      "after": "J06"
+    },
+    {
+      "before": "J18",
+      "after": "J09"
+    },
+    {
+      "before": "J07",
+      "after": "J13"
+    },
+    {
+      "before": "J03",
+      "after": "J17"
+    },
+    {
+      "before": "J10",
+      "after": "J05"
+    }
+  ]
+}

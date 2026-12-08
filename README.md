@@ -30,6 +30,11 @@ budget/SLA constraints case by case, without adding statutory coverage. Two
 proved infeasible under its fixed budget. These are synthetic economics, not
 measured customer profit. See the [optimization model and proof scope](catalogue/optimization/README.md).
 
+The [independent comparison tasks](comparisons/optimization/README.md) include a
+new 20-job/two-team scheduling model, a saved answer and a Bend-checkable cost
+bound. It adds business constraints without expanding legal coverage; greater
+specification complexity does not establish solver difficulty or superiority.
+
 - `main.bend` — implementation.
 - `LAWS.bend` — properties and their formal proofs.
 - `tests.bend` — complete expected result vectors for labelled examples.

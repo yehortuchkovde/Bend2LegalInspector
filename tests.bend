@@ -3,6 +3,7 @@ import ./main.bend as A
 import ./catalogue/optimization/month_close/case.bend as Ops_month_close
 import ./catalogue/optimization/early_close/case.bend as Ops_early_close
 import ./catalogue/optimization/tight_budget/case.bend as Ops_tight_budget
+import ./scheduling/tests.bend as Large_scheduling_tests
 
 # Synthetic examples; labels were fixed in examples/minimal/expected_results.json
 # before implementation. Each assertion covers ALL THREE results AND the verdict.

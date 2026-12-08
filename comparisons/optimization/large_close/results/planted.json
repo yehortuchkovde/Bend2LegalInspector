@@ -1,0 +1,108 @@
+{
+  "teams": {
+    "T1": [
+      {
+        "job_id": "J03",
+        "mode": "STANDARD",
+        "start_slot": 0
+      },
+      {
+        "job_id": "J01",
+        "mode": "EXPEDITED",
+        "start_slot": 7
+      },
+      {
+        "job_id": "J15",
+        "mode": "STANDARD",
+        "start_slot": 12
+      },
+      {
+        "job_id": "J19",
+        "mode": "STANDARD",
+        "start_slot": 21
+      },
+      {
+        "job_id": "J07",
+        "mode": "EXPEDITED",
+        "start_slot": 27
+      },
+      {
+        "job_id": "J20",
+        "mode": "EXPEDITED",
+        "start_slot": 31
+      },
+      {
+        "job_id": "J13",
+        "mode": "EXPEDITED",
+        "start_slot": 35
+      },
+      {
+        "job_id": "J05",
+        "mode": "EXPEDITED",
+        "start_slot": 40
+      },
+      {
+        "job_id": "J16",
+        "mode": "STANDARD",
+        "start_slot": 43
+      },
+      {
+        "job_id": "J09",
+        "mode": "STANDARD",
+        "start_slot": 51
+      }
+    ],
+    "T2": [
+      {
+        "job_id": "J14",
+        "mode": "STANDARD",
+        "start_slot": 0
+      },
+      {
+        "job_id": "J04",
+        "mode": "EXPEDITED",
+        "start_slot": 8
+      },
+      {
+        "job_id": "J08",
+        "mode": "EXPEDITED",
+        "start_slot": 11
+      },
+      {
+        "job_id": "J10",
+        "mode": "STANDARD",
+        "start_slot": 14
+      },
+      {
+        "job_id": "J18",
+        "mode": "EXPEDITED",
+        "start_slot": 22
+      },
+      {
+        "job_id": "J11",
+        "mode": "EXPEDITED",
+        "start_slot": 25
+      },
+      {
+        "job_id": "J12",
+        "mode": "EXPEDITED",
+        "start_slot": 29
+      },
+      {
+        "job_id": "J02",
+        "mode": "STANDARD",
+        "start_slot": 34
+      },
+      {
+        "job_id": "J06",
+        "mode": "STANDARD",
+        "start_slot": 41
+      },
+      {
+        "job_id": "J17",
+        "mode": "EXPEDITED",
+        "start_slot": 48
+      }
+    ]
+  }
+}

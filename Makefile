@@ -16,3 +16,4 @@ test:
 	python3 validate.py --test
 	python3 benchmark.py --check
 	python3 optimize.py --test
+	python3 comparisons/optimization/large_close/verify.py --test

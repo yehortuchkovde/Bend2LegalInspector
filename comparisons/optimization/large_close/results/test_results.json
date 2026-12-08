@@ -1,0 +1,729 @@
+{
+  "case_id": "OPS_LARGE_CLOSE_V1",
+  "fixture_count": 24,
+  "full_report_matches": 24,
+  "schema_rejections": 3,
+  "fixtures": {
+    "original": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "S1_overlap": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "D1_late": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "W1_standard_everywhere": {
+      "expected": {
+        "flags": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 11920,
+        "work_slots": 131,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 11920,
+        "work_slots": 131,
+        "fees_cents": 40000
+      }
+    },
+    "feasible_suboptimal": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 16143,
+        "work_slots": 87,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 16143,
+        "work_slots": 87,
+        "fees_cents": 40000
+      }
+    },
+    "S1_team_symmetry": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J01": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J15": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J19": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J07": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J20": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J13": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J05": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J16": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J09": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J04": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J08": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J10": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J18": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J11": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J12": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J02": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J06": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    },
+    "R1_T1_P1_earlier_J17": {
+      "expected": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      },
+      "observed": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "cost_cents": 15815,
+        "work_slots": 90,
+        "fees_cents": 40000
+      }
+    }
+  },
+  "label_provenance": "Separate oracle.py arithmetic, plus source-labelled mutations. No Bend output used as an expected label."
+}

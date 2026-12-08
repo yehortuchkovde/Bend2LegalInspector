@@ -1,0 +1,9 @@
+{
+  "algorithm": "Lagrangian bound plus backtracking; no formal model consulted",
+  "rate_cents_per_slot": 100,
+  "lower_bound_cents": 15815,
+  "cost_cents": 15815,
+  "work_slots": 90,
+  "nodes": 21,
+  "seconds": 0.0007849079997868103
+}

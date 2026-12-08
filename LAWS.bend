@@ -3,6 +3,7 @@ import ./main.bend as A
 import ./catalogue/optimization/month_close/LAWS.bend as Ops_month_close
 import ./catalogue/optimization/early_close/LAWS.bend as Ops_early_close
 import ./catalogue/optimization/tight_budget/LAWS.bend as Ops_tight_budget
+import ./comparisons/optimization/large_close/LAWS.bend as Ops_large_close
 
 # R1: 29 USC 1056(d)(3)(D)(iii); R2: Marsh I.7 p.3; R3: Marsh II.3 p.9.
 # Definitions and source URLs are in main.bend and examples/minimal/CUSTOM_RULES.md.

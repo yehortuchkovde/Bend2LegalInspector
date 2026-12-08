@@ -7,7 +7,7 @@ We moved from [v0: minimal validator](https://github.com/yehortuchkovde/Bend2Leg
 | Hypothesis | Cases and examples | Recorded results |
 | --- | --- | --- |
 | Formal checks capture intended rules | 263 separately labelled synthetic cases: valid, violating, boundary and unknown. Example: divert a prior award while preserving total payments; expect `FAIL` under §1056(d)(3)(A). | All checks/verdicts matched: 27 passes, 162 failures, 74 reviews; zero false passes. |
-| The approach supports optimization | Three synthetic scheduling cases, 48 schedules each under fixed budgets/deadlines. Example: month-close needs only job B expedited. | Margins improved $400 and $100. Tight-budget was infeasible: $800 minimum timely cost versus $750 budget. All 144 schedules matched a separate oracle. |
+| The approach supports optimization | Three synthetic scheduling cases, 48 schedules each under fixed budgets/deadlines. Example: [month-close task for independent comparison](comparisons/optimization/month_close.md). | Margins improved $400 and $100. Tight-budget was infeasible: $800 minimum timely cost versus $750 budget. All 144 schedules matched a separate oracle. |
 
 Synthetic conformance does not establish full legal faithfulness or real profitability. Official regulatory-example coverage: 0/9. Verification: Bend's built-in checker, not its kernel.
 

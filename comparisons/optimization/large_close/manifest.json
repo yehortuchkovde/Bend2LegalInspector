@@ -1,0 +1,14 @@
+{
+  "case_id": "OPS_LARGE_CLOSE_V1",
+  "rule_set_version": "LARGE_CLOSE_POLICY_V1",
+  "fixed_sha256": {
+    "case.json": "01797606d4dadbd520f1d73d3b339159448e3d8cdb775491f9c2abf8f3f56468",
+    "case.bend": "da58310b70cd6961eea4b6d05558c4f73d6405eb6938f69a9da74bb454117d07",
+    "task.md": "38155da0c2f70d8653a68ec2007ab340b829034443a3df06a4f6cab06697656e",
+    "results/planted.json": "3af4cefd424e9fdbe82dca0d31e0b8d306ac5c432ee73f802987c386bc07903d"
+  },
+  "legal_profile": "DEMO_MMC_STYLE_V1",
+  "legal_source_manifest": "../../../examples/minimal/sources/manifest.json",
+  "source_kind": "Synthetic company policy, not new statutory rules",
+  "version_delta": "New arbitrary-job two-team scheduling model; legacy 48-plan category and legal predicates unchanged."
+}
